@@ -5,7 +5,7 @@
 
 export interface ConditionCheck {
   footnoteId?: string;
-  type: 'cycleSetting' | 'cyclicDataSize' | 'firmwareVersion' | 'multicastForbidden' | 'multicastFilter' | 'notSupported' | 'firmwareVersionRequired';
+  type: 'cycleSetting' | 'cyclicDataSize' | 'multicastForbidden' | 'multicastFilter' | 'notSupported';
   description: string;
   check?: {
     /** ターゲットデバイス: '100MbpsRemote' | '100MbpsLocal' | 'all100Mbps' | 'all100MbpsRemote' など */
@@ -14,10 +14,6 @@ export interface ConditionCheck {
     parameter?: string;
     /** 期待値。値比較またはオブジェクト形式の複雑な条件 */
     requiredValue?: any;
-    /** ファームウェアバージョンの最大値（この値以下で制約あり） */
-    maxFirmwareVersion?: number;
-    /** ファームウェアバージョンの最小値（この値以上で許可） */
-    minFirmwareVersion?: number;
   };
 }
 
@@ -65,7 +61,6 @@ export interface MasterDeviceConnectionTables {
   topologyRestrictions?: Array<{
     topology: 'RING';
     description: string;
-    minFirmwareVersion?: number;
   }>;
   /** テーブル群: [masterSpeed][mode][deviceType] */
   tables: {

@@ -32,10 +32,8 @@ interface DeviceClassNodeData {
   cyclicDataBytes?: number;
   supportsMulticastFilter?: boolean;
   isRingCapable?: boolean;
-  firmwareVersion?: number;
   protocolVersion?: '1.0' | '2.0';
   portsUsed?: 'single' | 'both';
-  hardwareVersion?: number;
   maxStations?: number;
   cycleSetting?: 'LOW' | 'BASIC' | 'MID';
   switchType?: 'ClassB' | 'ClassA' | 'General';
@@ -67,9 +65,7 @@ const buildTooltipContent = (data: DeviceClassNodeData): string => {
     lines.push(`局番: ${data.stationNumber ?? '未設定'}`);
     lines.push(`マルチキャストフィルタ対応: ${data.supportsMulticastFilter != null ? (data.supportsMulticastFilter ? '対応' : '非対応') : '未設定'}`);
     lines.push(`リング対応可否: ${data.isRingCapable != null ? (data.isRingCapable ? '対応' : '非対応') : '未設定'}`);
-    lines.push(`ファームウェアバージョン: ${data.firmwareVersion ?? '未設定'}`);
     lines.push(`プロトコルバージョン: ${data.protocolVersion ?? '未設定'}`);
-    lines.push(`ハードウェアバージョン: ${data.hardwareVersion ?? '未設定'}`);
     lines.push(`最大接続局数: ${data.maxStations ?? '未設定'}`);
   } else if (data.stationType === 'local' || data.stationType === 'remote') {
     // ローカル/リモート局のパラメータ
@@ -86,7 +82,6 @@ const buildTooltipContent = (data: DeviceClassNodeData): string => {
     lines.push(`RX・RWr・LB・LW設定の合計バイト数: ${data.cyclicDataBytes ?? '未設定'}`);
     lines.push(`マルチキャストフィルタ対応: ${data.supportsMulticastFilter != null ? (data.supportsMulticastFilter ? '対応' : '非対応') : '未設定'}`);
     lines.push(`リング対応可否: ${data.isRingCapable != null ? (data.isRingCapable ? '対応' : '非対応') : '未設定'}`);
-    lines.push(`ファームウェアバージョン: ${data.firmwareVersion ?? '未設定'}`);
     lines.push(`プロトコルバージョン: ${data.protocolVersion ?? '未設定'}`);
   } else if (data.stationType?.startsWith('switch-')) {
     // スイッチノードのパラメータ

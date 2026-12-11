@@ -175,13 +175,11 @@ async function buildDeviceDefaults() {
           .filter(s => s),
         supportsMulticastFilter: getField('supportsMulticastFilter') === 'TRUE',
         isRingCapable: getField('isRingCapable') === 'TRUE',
-        firmwareVersion: getField('firmwareVersion'),
         protocolVersion: parseInt(getField('protocolVersion', '2')) || 2
       };
 
       if (currentSection === 'master') {
         device.maxStations = parseInt(getField('maxStations', '0')) || 0;
-        device.hardwareVersion = getField('hardwareVersion');
         device.category = getField('category', 'その他');
         device.notes = getField('notes');
       } else if (currentSection === 'localRemote') {

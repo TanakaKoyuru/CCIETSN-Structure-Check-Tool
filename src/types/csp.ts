@@ -49,7 +49,7 @@ export interface CspIndex {
 export interface CspDeviceDetail extends CspDeviceSummary {
   description?: string;
   ports?: number;             // 推奨ポート数
-  // ここに将来: firmwareVersion / vendor / capabilities 等
+  // ここに将来: vendor / capabilities 等
 }
 
 /** ランタイム検証用: インデックスらしい最小要件を満たすか */

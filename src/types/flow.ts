@@ -43,10 +43,8 @@ export interface FlowNodeData {
   cyclicDataBytes?: number; // サイクリックデータサイズ（バイト数）
   supportsMulticastFilter?: boolean; // マルチキャストフィルタ対応
   isRingCapable?: boolean; // リング対応可否
-  firmwareVersion?: number; // ファームウェアバージョン（例: 11, 13, 14...）
   protocolVersion?: '1.0' | '2.0'; // プロトコルバージョン
   portsUsed?: 'single' | 'both'; // マスタポート使用状態
-  hardwareVersion?: number; // ハードウェアバージョン
   maxStations?: number; // 最大接続局数（例: RJ71GN11-T2 = 121局）
   
   // ローカル/リモート局のパラメータ

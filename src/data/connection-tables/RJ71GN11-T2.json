@@ -27,13 +27,6 @@
                     "parameter": "cycleSetting",
                     "requiredValue": "LOW"
                   }
-                },
-                {
-                  "type": "masterPortConstraint",
-                  "description": "マスタのファームウェアバージョンが11以下の場合、P1またはP2のいずれか一方のみ使用できます。",
-                  "check": {
-                    "maxFirmwareVersion": 11
-                  }
                 }
               ]
             },
@@ -53,13 +46,6 @@
                     "parameter": "cycleSetting",
                     "requiredValue": "LOW"
                   }
-                },
-                {
-                  "type": "masterPortConstraint",
-                  "description": "マスタのファームウェアバージョンが11以下の場合、P1またはP2のいずれか一方のみ使用できます。",
-                  "check": {
-                    "maxFirmwareVersion": 11
-                  }
                 }
               ]
             },
@@ -78,13 +64,6 @@
                     "targetDevices": "100MbpsRemote",
                     "parameter": "cycleSetting",
                     "requiredValue": "LOW"
-                  }
-                },
-                {
-                  "type": "masterPortConstraint",
-                  "description": "マスタのファームウェアバージョンが11以下の場合、P1またはP2のいずれか一方のみ使用できます。",
-                  "check": {
-                    "maxFirmwareVersion": 11
                   }
                 }
               ]
@@ -105,13 +84,6 @@
                     "parameter": "cycleSetting",
                     "requiredValue": "LOW"
                   }
-                },
-                {
-                  "type": "masterPortConstraint",
-                  "description": "マスタのファームウェアバージョンが11以下の場合、P1またはP2のいずれか一方のみ使用できます。",
-                  "check": {
-                    "maxFirmwareVersion": 11
-                  }
                 }
               ]
             },
@@ -123,15 +95,6 @@
                 "S",
                 "H",
                 "N"
-              ],
-              "conditions": [
-                {
-                  "type": "masterPortConstraint",
-                  "description": "マスタのファームウェアバージョンが11以下の場合、P1またはP2のいずれか一方のみ使用できます。",
-                  "check": {
-                    "maxFirmwareVersion": 11
-                  }
-                }
               ]
             },
             {
@@ -142,15 +105,6 @@
                 "S",
                 "H",
                 "N"
-              ],
-              "conditions": [
-                {
-                  "type": "masterPortConstraint",
-                  "description": "マスタのファームウェアバージョンが11以下の場合、P1またはP2のいずれか一方のみ使用できます。",
-                  "check": {
-                    "maxFirmwareVersion": 11
-                  }
-                }
               ]
             },
             {
@@ -161,15 +115,6 @@
                 "S",
                 "H",
                 "N"
-              ],
-              "conditions": [
-                {
-                  "type": "masterPortConstraint",
-                  "description": "マスタのファームウェアバージョンが11以下の場合、P1またはP2のいずれか一方のみ使用できます。",
-                  "check": {
-                    "maxFirmwareVersion": 11
-                  }
-                }
               ]
             },
             {
@@ -201,15 +146,6 @@
                 "S",
                 "H",
                 "N"
-              ],
-              "conditions": [
-                {
-                  "type": "masterPortConstraint",
-                  "description": "マスタのファームウェアバージョンが11以下の場合、P1またはP2のいずれか一方のみ使用できます。",
-                  "check": {
-                    "maxFirmwareVersion": 11
-                  }
-                }
               ]
             }
           ]
@@ -236,13 +172,6 @@
                     "targetDevices": "100MbpsRemote",
                     "parameter": "cycleSetting",
                     "requiredValue": "LOW"
-                  }
-                },
-                {
-                  "type": "masterPortConstraint",
-                  "description": "ファームウェアバージョンが13以前のマスタ局の場合，P1またはP2のどちらか一方のみ使用できます。",
-                  "check": {
-                    "maxFirmwareVersion": 13
                   }
                 }
               ]
@@ -444,15 +373,6 @@
                 "S",
                 "H",
                 "N"
-              ],
-              "conditions": [
-                {
-                  "type": "ethernetDataWarning",
-                  "description": "ファームウェアバージョンが\"13\"以前のマスタ局にEthernet機器を接続した場合，Ethernet機器にサイクリックデータが送信されるため，Ethernet機器によっては通信できないことがあります",
-                  "check": {
-                    "maxFirmwareVersion": 13
-                  }
-                }
               ]
             },
             {
@@ -463,22 +383,6 @@
                 "S",
                 "H",
                 "N"
-              ],
-              "conditions": [
-                {
-                  "type": "masterPortConstraint",
-                  "description": "ファームウェアバージョンが13以前のマスタ局の場合，P1またはP2のどちらか一方のみ使用できます。",
-                  "check": {
-                    "maxFirmwareVersion": 13
-                  }
-                },
-                {
-                  "type": "ethernetDataWarning",
-                  "description": "ファームウェアバージョンが\"13\"以前のマスタ局にEthernet機器を接続した場合，Ethernet機器にサイクリックデータが送信されるため，Ethernet機器によっては通信できないことがあります",
-                  "check": {
-                    "maxFirmwareVersion": 13
-                  }
-                }
               ]
             }
           ]
@@ -1319,8 +1223,7 @@
                 "S",
                 "H",
                 "N"
-              ],
-              "conditions": []
+              ]
             },
             {
               "from": "ethernet-100M",
@@ -1330,8 +1233,7 @@
                 "S",
                 "H",
                 "N"
-              ],
-              "conditions": []
+              ]
             }
           ]
         }
@@ -1482,8 +1384,7 @@
                 "S",
                 "H",
                 "N"
-              ],
-              "conditions": []
+              ]
             },
             {
               "from": "ethernet-100M",
@@ -1493,8 +1394,7 @@
                 "S",
                 "H",
                 "N"
-              ],
-              "conditions": []
+              ]
             },
             {
               "from": "local-B-100M",
@@ -1542,15 +1442,6 @@
                 "S",
                 "H",
                 "N"
-              ],
-              "conditions": [
-                {
-                  "type": "ethernetDataWarning",
-                  "description": "ファームウェアバージョンが\"13\"以前のマスタ局にEthernet機器を接続した場合，Ethernet機器にサイクリックデータが送信されるため，Ethernet機器によっては通信できないことがあります",
-                  "check": {
-                    "maxFirmwareVersion": 13
-                  }
-                }
               ]
             }
           ]
@@ -1704,8 +1595,7 @@
                 "S",
                 "H",
                 "N"
-              ],
-              "conditions": []
+              ]
             },
             {
               "from": "ethernet-100M",
@@ -1715,8 +1605,7 @@
                 "S",
                 "H",
                 "N"
-              ],
-              "conditions": []
+              ]
             }
           ]
         }
@@ -1867,8 +1756,7 @@
                 "S",
                 "H",
                 "N"
-              ],
-              "conditions": []
+              ]
             },
             {
               "from": "ethernet-100M",
@@ -1878,8 +1766,7 @@
                 "S",
                 "H",
                 "N"
-              ],
-              "conditions": []
+              ]
             },
             {
               "from": "local-B-100M",

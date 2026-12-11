@@ -24,7 +24,6 @@ export interface BaseDevice {
   maxPorts: number;
   defaultPortType: 'ethernet' | 'optical';
   supportsOpticalPorts: boolean;
-  firmwareVersion: string;
   protocolVersion: number;
   notes: string;
 }
@@ -40,7 +39,6 @@ export interface MasterDevice extends BaseDevice {
   speedOptions: string[];
   supportsMulticastFilter: boolean;
   isRingCapable: boolean;
-  hardwareVersion: string;
 }
 
 /** ローカル・リモート局デバイス */
@@ -369,19 +367,6 @@ export function getNotes(deviceId: string): string {
 // ============ 右クリック編集用パラメータ取得関数 ============
 
 /**
- * デバイスID から ファームウェアバージョンのデフォルト値を取得
- * @param deviceId デバイスID
- * @returns ファームウェアバージョン、未設定の場合は空文字列
- */
-export function getDefaultFirmwareVersion(deviceId: string): string | number {
-  const device = getDeviceDefaults(deviceId);
-  if (device && 'firmwareVersion' in device) {
-    return device.firmwareVersion ?? '';
-  }
-  return '';
-}
-
-/**
  * デバイスID から プロトコルバージョンのデフォルト値を取得
  * @param deviceId デバイスID
  * @returns プロトコルバージョン ('1.0' | '2.0')、見つからない場合は '2.0'
@@ -392,25 +377,6 @@ export function getDefaultProtocolVersion(deviceId: string): '1.0' | '2.0' {
     return device.protocolVersion === 1 ? '1.0' : '2.0';
   }
   return '2.0';
-}
-
-/**
- * デバイスID から ハードウェアバージョンのデフォルト値を取得 (マスタ・ローカル・リモート局用)
- * @param deviceId デバイスID
- * @returns ハードウェアバージョン、未設定の場合は空文字列
- */
-export function getDefaultHardwareVersion(deviceId: string): string | number {
-  const masterDevice = getMasterDevice(deviceId);
-  if (masterDevice && 'hardwareVersion' in masterDevice) {
-    return (masterDevice.hardwareVersion as string | number) ?? '';
-  }
-  
-  const lrDevice = getLocalRemoteDevice(deviceId);
-  if (lrDevice && 'hardwareVersion' in lrDevice) {
-    return (lrDevice.hardwareVersion as string | number) ?? '';
-  }
-  
-  return '';
 }
 
 /**

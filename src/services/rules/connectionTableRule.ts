@@ -90,7 +90,7 @@ function formatSwitchType(type: string): string {
 
 /**
  * パターン1: Class Bのみ ユニキャスト 1Gbpsマスタ
- * 脚注: *1=周期設定 低速, *2=サイクリックデータサイズ2K以下, *3=FW制約(P1/P2片側のみ)
+ * 脚注: *1=周期設定 低速, *2=サイクリックデータサイズ2K以下
  */
 const CONNECTION_TABLE_CLASSB_UNICAST_1G: Record<string, Record<string, ConnectionTableCell>> = {
   'master-B-1G': {
@@ -425,8 +425,8 @@ const CONNECTION_TABLE_BA_UNICAST_100M: Record<string, Record<string, Connection
 
 /**
  * パターン5: Class Bのみ マルチキャスト 1Gbpsマスタ
- * 脚注: *1=周期設定 低速, *2=転送禁止設定, *3=FW制約(Ethernet機器接続時), 
- *       *4=サイクリックデータサイズ2K以下, *5=FW制約(P1/P2片側のみ), *6=マルチキャストフィルタ対応
+ * 脚注: *1=周期設定 低速, *2=転送禁止設定,
+ *       *4=サイクリックデータサイズ2K以下, *6=マルチキャストフィルタ対応
  */
 const CONNECTION_TABLE_CLASSB_MULTICAST_1G: Record<string, Record<string, ConnectionTableCell>> = {
   'master-B-1G': {
@@ -489,7 +489,7 @@ const CONNECTION_TABLE_CLASSB_MULTICAST_1G: Record<string, Record<string, Connec
 
 /**
  * パターン6: Class Bのみ マルチキャスト 100Mbpsマスタ
- * 脚注: *1=周期設定 基本周期/中速, *2=FW制約(Ethernet機器接続時), 
+ * 脚注: *1=周期設定 基本周期/中速,
  *       *3=転送禁止設定(終端側混在時), *4=マルチキャストフィルタ対応
  */
 const CONNECTION_TABLE_CLASSB_MULTICAST_100M: Record<string, Record<string, ConnectionTableCell>> = {
@@ -831,119 +831,6 @@ function checkCycleSettingByMasterSpeed(
 }
 
 /**
- * マスタポート制約をチェック
- * - ファームウェアバージョンが11以下の場合、P1またはP2のいずれか一方のみ使用可能
- * - 適用条件: RJ71GN11-T2, ユニキャスト, マスタ1G, クラスB, ネットワークに100M機器存在
- */
-function checkMasterPortConstraint(
-  masterNode: Node<FlowNodeData>,
-  _otherNode: Node<FlowNodeData>,
-  _nodes: Node<FlowNodeData>[],
-  edges: Edge[],
-  maxFirmwareVersion: number = 11  // デフォルトは 11（ユニキャスト用）
-): InternalValidationResult {
-  // マスタのファームウェアバージョンを確認
-  const firmwareVersion = masterNode.data.firmwareVersion;
-  console.log(`  [checkMasterPortConstraint] マスタ: "${masterNode.data.label}", FW version: ${firmwareVersion}, maxFirmwareVersion: ${maxFirmwareVersion}`);
-
-  // ファームウェアバージョンが制限値より大きい場合は制約なし
-  if (firmwareVersion === undefined || firmwareVersion > maxFirmwareVersion) {
-    console.log(`  [checkMasterPortConstraint] FW version > ${maxFirmwareVersion} or undefined → 制約なし`);
-    return { met: true };
-  }
-
-  // FW version <= maxFirmwareVersion の場合、P1/P2 使用状態をチェック
-  console.log(`  [checkMasterPortConstraint] FW version <= ${maxFirmwareVersion} → ポート制約あり`);
-
-  // マスタの接続されているエッジを取得
-  const masterEdges = edges.filter(e => e.source === masterNode.id || e.target === masterNode.id);
-  console.log(`  [checkMasterPortConstraint] マスタ接続エッジ数: ${masterEdges.length}`);
-  
-  // デバッグ: エッジの詳細を出力
-  masterEdges.forEach((edge, idx) => {
-    console.log(`    エッジ${idx}: source=${edge.source}, sourceHandle=${edge.sourceHandle}, target=${edge.target}, targetHandle=${edge.targetHandle}`);
-  });
-
-  // ポート情報を抽出
-  const usedPorts = new Set<string>();
-  for (const edge of masterEdges) {
-    const sourceHandle = edge.sourceHandle || '';
-    const targetHandle = edge.targetHandle || '';
-    
-    console.log(`  [checkMasterPortConstraint] エッジ処理: source=${edge.source}, target=${edge.target}`);
-    console.log(`    sourceHandle="${sourceHandle}", targetHandle="${targetHandle}"`);
-    
-    // マスタがソースの場合（マスタから出ていく接続）
-    if (edge.source === masterNode.id) {
-      console.log(`    マスタがソース。sourceHandle="${sourceHandle}"`);
-      // ハンドルID形式: "port1_out", "port2_out" など
-      if (sourceHandle) {
-        const match = sourceHandle.match(/port([12])/);
-        if (match) {
-          usedPorts.add(match[1] === '1' ? 'P1' : 'P2');
-          console.log(`    → ポート検出: P${match[1]}`);
-        }
-      }
-    }
-    
-    // マスタがターゲットの場合（マスタへ入ってくる接続）
-    if (edge.target === masterNode.id) {
-      console.log(`    マスタがターゲット。targetHandle="${targetHandle}"`);
-      if (targetHandle) {
-        const match = targetHandle.match(/port([12])/);
-        if (match) {
-          usedPorts.add(match[1] === '1' ? 'P1' : 'P2');
-          console.log(`    → ポート検出: P${match[1]}`);
-        }
-      }
-    }
-  }
-
-  console.log(`  [checkMasterPortConstraint] 使用ポート: ${Array.from(usedPorts).join(', ')}`);
-
-  // P1とP2が両方使用されている場合はエラー
-  if (usedPorts.has('P1') && usedPorts.has('P2')) {
-    console.log(`  [checkMasterPortConstraint] P1とP2が両方使用 → エラー`);
-    return {
-      met: false,
-      severity: 'error',
-      reason: `ファームウェアバージョンが${firmwareVersion}の場合、マスタのポートはP1またはP2のいずれか一方のみ使用可能です。現在両方のポートが使用されています`
-    };
-  }
-
-  console.log(`  [checkMasterPortConstraint] OK (ポート数: ${usedPorts.size})`);
-  return { met: true };
-}
-
-/**
- * Ethernet データ警告検証
- * FW ≤ 13 の場合、マスタ局が Ethernet 機器に接続するとき警告を発行
- * @param masterNode - マスタノード
- * @param maxFirmwareVersion - チェック対象の最大 FW バージョン
- * @returns 検証結果（met=false で警告）
- */
-function checkEthernetDataWarning(
-  masterNode: Node<FlowNodeData>,
-  maxFirmwareVersion: number = 13
-): InternalValidationResult {
-  const firmwareVersion = masterNode.data.firmwareVersion;
-  console.log(`  [checkEthernetDataWarning] マスタ: "${masterNode.data.label}", FW version: ${firmwareVersion}, maxFirmwareVersion: ${maxFirmwareVersion}`);
-
-  // ファームウェアバージョンが制限値以下の場合は警告
-  if (firmwareVersion !== undefined && firmwareVersion <= maxFirmwareVersion) {
-    console.log(`  [checkEthernetDataWarning] FW version <= ${maxFirmwareVersion} → 警告を発行`);
-    return {
-      met: false,
-      severity: 'warning',
-      reason: `ファームウェアバージョンが${firmwareVersion}の場合、Ethernet機器にサイクリックデータが送信されるため、Ethernet機器によっては通信できないことがあります`
-    };
-  }
-
-  console.log(`  [checkEthernetDataWarning] FW version > ${maxFirmwareVersion} → 警告なし`);
-  return { met: true };
-}
-
-/**
  * 機能未対応チェック
  * 現バージョンで対応していない機能に対するエラーを返す
  * @param description - エラーメッセージ
@@ -957,40 +844,6 @@ function checkNotSupported(
     met: false,
     severity: 'error',
     reason: description
-  };
-}
-
-/**
- * ファームウェアバージョン要件チェック
- * 指定されたminFirmwareVersion以上でない場合はエラー
- * @param masterNode - マスタノード
- * @param minFirmwareVersion - 必要な最小FWバージョン
- * @returns 検証結果
- */
-function checkFirmwareVersionRequired(
-  masterNode: Node<FlowNodeData>,
-  minFirmwareVersion: number
-): InternalValidationResult {
-  const firmwareVersion = masterNode.data.firmwareVersion;
-  
-  // FWバージョンが未設定の場合は最新版とみなす（開発用）
-  if (firmwareVersion === undefined) {
-    console.log(`  [checkFirmwareVersionRequired] FW version undefined → 許可（開発モード）`);
-    return { met: true };
-  }
-  
-  // FWバージョンが要件を満たす場合
-  if (firmwareVersion >= minFirmwareVersion) {
-    console.log(`  [checkFirmwareVersionRequired] FW version ${firmwareVersion} >= ${minFirmwareVersion} → OK`);
-    return { met: true };
-  }
-  
-  // FWバージョンが不足している場合
-  console.log(`  [checkFirmwareVersionRequired] FW version ${firmwareVersion} < ${minFirmwareVersion} → NG`);
-  return {
-    met: false,
-    severity: 'error',
-    reason: `この接続にはファームウェアバージョン${minFirmwareVersion}以上が必要です（現在: v${firmwareVersion}）`
   };
 }
 
@@ -1087,8 +940,7 @@ function checkFootnotesAndValidate(
   labelA: string,
   labelB: string,
   jsonTable?: import('@/types/connectionTable').ConnectionTable | null,
-  cellData?: { status: string; switches?: string[]; conditions?: any[] } | null,
-  edges?: Edge[]
+  cellData?: { status: string; switches?: string[]; conditions?: any[] } | null
 ): ValidationResult | null {
   const unmetFootnotes: Array<{ footnote: string; reason: string; severity?: 'warning' | 'error' }> = [];
 
@@ -1143,39 +995,6 @@ function checkFootnotesAndValidate(
             severity: checkA.severity || 'error'
           });
         }
-      } else if (condition.type === 'masterPortConstraint') {
-        console.log(`  [条件チェック] masterPortConstraint を確認中...`);
-        
-        // マスタノードに対してのみチェック
-        if (masterNode && edges) {
-          const maxFirmwareVersion = condition.check?.maxFirmwareVersion || 11;
-          const checkResult = checkMasterPortConstraint(masterNode, nodeA, nodes, edges, maxFirmwareVersion);
-          if (!checkResult.met) {
-            unmetFootnotes.push({
-              footnote: '*3',
-              reason: checkResult.reason || 'masterPortConstraint チェック失敗',
-              severity: checkResult.severity || 'error'
-            });
-          }
-        }
-      } else if (condition.type === 'ethernetDataWarning') {
-        console.log(`  [条件チェック] ========== ethernetDataWarning を確認中 ==========`);
-        console.log(`  [条件チェック] condition.check:`, condition.check);
-        
-        // マスタノードに対してのみチェック
-        if (masterNode) {
-          const maxFirmwareVersion = condition.check?.maxFirmwareVersion || 13;
-          console.log(`  [条件チェック] maxFirmwareVersion: ${maxFirmwareVersion}, masterNode: ${masterNode.data.label}`);
-          const checkResult = checkEthernetDataWarning(masterNode, maxFirmwareVersion);
-          console.log(`  [条件チェック] checkResult:`, checkResult);
-          if (!checkResult.met) {
-            unmetFootnotes.push({
-              footnote: '*4',
-              reason: checkResult.reason || 'ethernetDataWarning チェック失敗',
-              severity: checkResult.severity || 'warning'
-            });
-          }
-        }
       } else if (condition.type === 'notSupported') {
         console.log(`  [条件チェック] notSupported を確認中...`);
         
@@ -1186,19 +1005,6 @@ function checkFootnotesAndValidate(
             reason: checkResult.reason || condition.description,
             severity: checkResult.severity || 'error'
           });
-        }
-      } else if (condition.type === 'firmwareVersionRequired') {
-        console.log(`  [条件チェック] firmwareVersionRequired を確認中...`);
-        
-        if (masterNode && condition.check?.minFirmwareVersion !== undefined) {
-          const checkResult = checkFirmwareVersionRequired(masterNode, condition.check.minFirmwareVersion);
-          if (!checkResult.met) {
-            unmetFootnotes.push({
-              footnote: '*FW',
-              reason: checkResult.reason || 'ファームウェアバージョン不足',
-              severity: checkResult.severity || 'error'
-            });
-          }
         }
       }
       // 他の condition types はここで追加
@@ -1531,8 +1337,7 @@ function validateWithSwitchCheck(
           labelA,
           labelB,
           jsonTable,
-          cellData,
-          edges
+          cellData
         );
       }
       
@@ -1580,8 +1385,7 @@ function validateWithSwitchCheck(
           labelA,
           labelB,
           jsonTable,
-          viaSwitchCellData,
-          edges
+          viaSwitchCellData
         );
       }
       
@@ -1607,8 +1411,7 @@ function validateWithSwitchCheck(
           labelA,
           labelB,
           jsonTable,
-          cellData,
-          edges
+          cellData
         );
       }
       
@@ -1682,8 +1485,7 @@ function validateWithSwitchCheck(
           labelA,
           labelB,
           jsonTable,
-          viaSwitchCellData,
-          edges
+          viaSwitchCellData
         );
       }
       

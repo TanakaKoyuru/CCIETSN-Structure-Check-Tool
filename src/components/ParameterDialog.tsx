@@ -20,6 +20,7 @@ import {
   Box
 } from '@mui/material';
 import { isPortCountEditable, getPortCountRange, getOpticalPortInfo } from '../utils/portCountDict';
+import { isGenericStation } from '../utils/genericDevice';
 
 interface ParameterDialogProps {
   open: boolean;
@@ -29,13 +30,11 @@ interface ParameterDialogProps {
   currentData: {
     portCount?: number;
     maxStations?: number;
-    firmwareVersion?: number | string;
     protocolVersion?: '1.0' | '2.0';
     cyclicDataBytes?: number;
     supportsMulticastFilter?: boolean;
     isRingCapable?: boolean;
     portsUsed?: 'single' | 'both';
-    hardwareVersion?: number | string;
     cycleSetting?: 'LOW' | 'BASIC' | 'MID';
     forbiddenPortsConfigured?: Set<string>;
     isGenericMaster?: boolean; // 汎用マスタ局かどうか
@@ -61,7 +60,6 @@ export function ParameterDialog({
 }: ParameterDialogProps) {
   const [portCount, setPortCount] = useState<number>(currentData.portCount ?? 2);
   const [maxStations, setMaxStations] = useState<number | ''>(currentData.maxStations ?? '');
-  const [firmwareVersion, setFirmwareVersion] = useState<number | string | ''>(currentData.firmwareVersion ?? '');
   const [protocolVersion, setProtocolVersion] = useState<'1.0' | '2.0' | ''>( currentData.protocolVersion ?? '');
   const [cyclicDataBytes, setCyclicDataBytes] = useState<number | ''>(currentData.cyclicDataBytes ?? '');
   const [supportsMulticastFilter, setSupportsMulticastFilter] = useState<'対応' | '非対応' | '未設定'>(
@@ -71,7 +69,6 @@ export function ParameterDialog({
     currentData.isRingCapable === true ? '対応' : currentData.isRingCapable === false ? '非対応' : '未設定'
   );
   const [portsUsed, setPortsUsed] = useState<'single' | 'both' | ''>(currentData.portsUsed ?? '');
-  const [hardwareVersion, setHardwareVersion] = useState<number | string | ''>(currentData.hardwareVersion ?? '');
   const [cycleSetting, setCycleSetting] = useState<'LOW' | 'BASIC' | 'MID' | ''>( currentData.cycleSetting ?? '');
   const [forbiddenPorts, setForbiddenPorts] = useState<Set<string>>(currentData.forbiddenPortsConfigured ?? new Set());
   const [portType, setPortType] = useState<'ethernet' | 'optical'>(currentData.portType ?? 'ethernet');
@@ -84,7 +81,6 @@ export function ParameterDialog({
   useEffect(() => {
     setPortCount(currentData.portCount ?? 2);
     setMaxStations(currentData.maxStations ?? '');
-    setFirmwareVersion(currentData.firmwareVersion ?? '');
     setProtocolVersion(currentData.protocolVersion ?? '');
     setCyclicDataBytes(currentData.cyclicDataBytes ?? '');
     setSupportsMulticastFilter(
@@ -94,7 +90,6 @@ export function ParameterDialog({
       currentData.isRingCapable === true ? '対応' : currentData.isRingCapable === false ? '非対応' : '未設定'
     );
     setPortsUsed(currentData.portsUsed ?? '');
-    setHardwareVersion(currentData.hardwareVersion ?? '');
     setCycleSetting(currentData.cycleSetting ?? '');
     setForbiddenPorts(currentData.forbiddenPortsConfigured ?? new Set());
     setPortType(currentData.portType ?? 'ethernet');
@@ -115,24 +110,23 @@ export function ParameterDialog({
       if (currentData.isGenericMaster && maxStations !== '') {
         params.maxStations = Number(maxStations);
       }
-      // 未設定の場合は null を明示的に設定
-      params.firmwareVersion = firmwareVersion !== '' ? firmwareVersion : null;
       params.protocolVersion = protocolVersion !== '' ? protocolVersion : null;
-      params.hardwareVersion = hardwareVersion !== '' ? hardwareVersion : null;
-      params.supportsMulticastFilter = supportsMulticastFilter !== '未設定' ? (supportsMulticastFilter === '対応') : null;
-      params.isRingCapable = isRingCapable !== '未設定' ? (isRingCapable === '対応') : null;
+      if (isGenericDevice) {
+        params.supportsMulticastFilter = supportsMulticastFilter !== '未設定' ? (supportsMulticastFilter === '対応') : null;
+        params.isRingCapable = isRingCapable !== '未設定' ? (isRingCapable === '対応') : null;
+      }
     }
 
     // ローカル局・リモート局のパラメータ
     if (stationType === 'local' || stationType === 'remote') {
       // 未設定の場合は null を明示的に設定
-      params.firmwareVersion = firmwareVersion !== '' ? firmwareVersion : null;
       params.protocolVersion = protocolVersion !== '' ? protocolVersion : null;
       params.cycleSetting = cycleSetting !== '' ? cycleSetting : null;
       params.cyclicDataBytes = cyclicDataBytes !== '' ? Number(cyclicDataBytes) : null;
-      params.hardwareVersion = hardwareVersion !== '' ? hardwareVersion : null;
-      params.supportsMulticastFilter = supportsMulticastFilter !== '未設定' ? (supportsMulticastFilter === '対応') : null;
-      params.isRingCapable = isRingCapable !== '未設定' ? (isRingCapable === '対応') : null;
+      if (isGenericDevice) {
+        params.supportsMulticastFilter = supportsMulticastFilter !== '未設定' ? (supportsMulticastFilter === '対応') : null;
+        params.isRingCapable = isRingCapable !== '未設定' ? (isRingCapable === '対応') : null;
+      }
     }
 
     // スイッチのパラメータ
@@ -169,7 +163,7 @@ export function ParameterDialog({
   // ポート数の変更可否を判定
   // ネットワーク機器はstationTypeで判定、汎用機器はgeneric-{stationType}、TSN機器はmodelNameで判定
   const isNetworkDevice = stationType.startsWith('switch-') || stationType === 'ethernet-device';
-  const isGenericDevice = nodeLabel.includes('汎用');
+  const isGenericDevice = isGenericStation({ stationType, modelName: currentData.modelName });
   
   let deviceId: string;
   if (isNetworkDevice) {
@@ -239,15 +233,6 @@ export function ParameterDialog({
                 fullWidth
                 size="small"
               />
-              <TextField
-                label="ファームウェアバージョン"
-                type="number"
-                value={firmwareVersion}
-                onChange={(e) => setFirmwareVersion(e.target.value === '' ? '' : Number(e.target.value))}
-                inputProps={{ min: 0, step: 1 }}
-                fullWidth
-                size="small"
-              />
               <FormControl fullWidth size="small">
                 <InputLabel>プロトコルバージョン</InputLabel>
                 <Select
@@ -260,54 +245,40 @@ export function ParameterDialog({
                   <MenuItem value="2.0">2.0</MenuItem>
                 </Select>
               </FormControl>
-              <FormControl fullWidth size="small">
-                <InputLabel>マルチキャストフィルタ対応</InputLabel>
-                <Select
-                  value={supportsMulticastFilter}
-                  onChange={(e) => setSupportsMulticastFilter(e.target.value as any)}
-                  label="マルチキャストフィルタ対応"
-                >
-                  <MenuItem value="未設定">未設定</MenuItem>
-                  <MenuItem value="対応">対応</MenuItem>
-                  <MenuItem value="非対応">非対応</MenuItem>
-                </Select>
-              </FormControl>
-              <FormControl fullWidth size="small">
-                <InputLabel>リング対応可否</InputLabel>
-                <Select
-                  value={isRingCapable}
-                  onChange={(e) => setIsRingCapable(e.target.value as any)}
-                  label="リング対応可否"
-                >
-                  <MenuItem value="未設定">未設定</MenuItem>
-                  <MenuItem value="対応">対応</MenuItem>
-                  <MenuItem value="非対応">非対応</MenuItem>
-                </Select>
-              </FormControl>
-              <TextField
-                label="ハードウェアバージョン"
-                type="number"
-                value={hardwareVersion}
-                onChange={(e) => setHardwareVersion(e.target.value === '' ? '' : Number(e.target.value))}
-                inputProps={{ min: 0, step: 1 }}
-                fullWidth
-                size="small"
-              />
+              {isGenericDevice && (
+                <>
+                  <FormControl fullWidth size="small">
+                    <InputLabel>マルチキャストフィルタ対応</InputLabel>
+                    <Select
+                      value={supportsMulticastFilter}
+                      onChange={(e) => setSupportsMulticastFilter(e.target.value as any)}
+                      label="マルチキャストフィルタ対応"
+                    >
+                      <MenuItem value="未設定">未設定</MenuItem>
+                      <MenuItem value="対応">対応</MenuItem>
+                      <MenuItem value="非対応">非対応</MenuItem>
+                    </Select>
+                  </FormControl>
+                  <FormControl fullWidth size="small">
+                    <InputLabel>リング対応可否</InputLabel>
+                    <Select
+                      value={isRingCapable}
+                      onChange={(e) => setIsRingCapable(e.target.value as any)}
+                      label="リング対応可否"
+                    >
+                      <MenuItem value="未設定">未設定</MenuItem>
+                      <MenuItem value="対応">対応</MenuItem>
+                      <MenuItem value="非対応">非対応</MenuItem>
+                    </Select>
+                  </FormControl>
+                </>
+              )}
             </>
           )}
 
           {/* ローカル局・リモート局のパラメータ */}
           {isLocalOrRemote && (
             <>
-              <TextField
-                label="ファームウェアバージョン"
-                type="number"
-                value={firmwareVersion}
-                onChange={(e) => setFirmwareVersion(e.target.value === '' ? '' : Number(e.target.value))}
-                inputProps={{ min: 0, step: 1 }}
-                fullWidth
-                size="small"
-              />
               <FormControl fullWidth size="small">
                 <InputLabel>プロトコルバージョン</InputLabel>
                 <Select
@@ -342,30 +313,34 @@ export function ParameterDialog({
                 fullWidth
                 size="small"
               />
-              <FormControl fullWidth size="small">
-                <InputLabel>マルチキャストフィルタ対応</InputLabel>
-                <Select
-                  value={supportsMulticastFilter}
-                  onChange={(e) => setSupportsMulticastFilter(e.target.value as any)}
-                  label="マルチキャストフィルタ対応"
-                >
-                  <MenuItem value="未設定">未設定</MenuItem>
-                  <MenuItem value="対応">対応</MenuItem>
-                  <MenuItem value="非対応">非対応</MenuItem>
-                </Select>
-              </FormControl>
-              <FormControl fullWidth size="small">
-                <InputLabel>リング対応可否</InputLabel>
-                <Select
-                  value={isRingCapable}
-                  onChange={(e) => setIsRingCapable(e.target.value as any)}
-                  label="リング対応可否"
-                >
-                  <MenuItem value="未設定">未設定</MenuItem>
-                  <MenuItem value="対応">対応</MenuItem>
-                  <MenuItem value="非対応">非対応</MenuItem>
-                </Select>
-              </FormControl>
+              {isGenericDevice && (
+                <>
+                  <FormControl fullWidth size="small">
+                    <InputLabel>マルチキャストフィルタ対応</InputLabel>
+                    <Select
+                      value={supportsMulticastFilter}
+                      onChange={(e) => setSupportsMulticastFilter(e.target.value as any)}
+                      label="マルチキャストフィルタ対応"
+                    >
+                      <MenuItem value="未設定">未設定</MenuItem>
+                      <MenuItem value="対応">対応</MenuItem>
+                      <MenuItem value="非対応">非対応</MenuItem>
+                    </Select>
+                  </FormControl>
+                  <FormControl fullWidth size="small">
+                    <InputLabel>リング対応可否</InputLabel>
+                    <Select
+                      value={isRingCapable}
+                      onChange={(e) => setIsRingCapable(e.target.value as any)}
+                      label="リング対応可否"
+                    >
+                      <MenuItem value="未設定">未設定</MenuItem>
+                      <MenuItem value="対応">対応</MenuItem>
+                      <MenuItem value="非対応">非対応</MenuItem>
+                    </Select>
+                  </FormControl>
+                </>
+              )}
             </>
           )}
 

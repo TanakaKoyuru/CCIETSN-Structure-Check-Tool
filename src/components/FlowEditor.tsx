@@ -20,6 +20,7 @@ import RF, {
 import type { ReactFlowInstance } from 'reactflow';
 import 'reactflow/dist/style.css';
 import { getMasterDevice, getLocalRemoteDevice, getSwitchDevice, getEthernetDevice, getDefaultProtocolVersion } from '../utils/deviceDefaults';
+import { isGenericStation } from '../utils/genericDevice';
 
 import { useFlowStore } from '../store/flowStore';
 import DeviceClassNode from './nodes/DeviceClassNode';
@@ -456,6 +457,7 @@ export default function FlowEditor() {
         
         const nodeData: any = {
           label: dev.label,
+          modelName: dev.label || dev.id,
           imageUrl: dev.image ? baseUrl + dev.image : undefined,
           deviceClass: deviceDefaults?.defaultClass || 'B',
           deviceClassOptions: undefined, // Class変更不可
@@ -471,10 +473,6 @@ export default function FlowEditor() {
         
         // device-defaults.json の値をマージ
         if (deviceDefaults) {
-          const fwVersion = deviceDefaults.firmwareVersion;
-          nodeData.firmwareVersion = fwVersion && fwVersion !== '' ? Number(fwVersion) : undefined;
-          const hwVersion = deviceDefaults.hardwareVersion;
-          nodeData.hardwareVersion = hwVersion && hwVersion !== '' ? Number(hwVersion) : undefined;
           nodeData.protocolVersion = getDefaultProtocolVersion(dev.label || dev.id);
           nodeData.supportsMulticastFilter = deviceDefaults.supportsMulticastFilter;
           nodeData.isRingCapable = deviceDefaults.isRingCapable;
@@ -556,10 +554,6 @@ export default function FlowEditor() {
         
         // device-defaults.json の値をマージ
         if (deviceDefaults) {
-          const fwVersion = deviceDefaults.firmwareVersion;
-          nodeData.firmwareVersion = fwVersion && fwVersion !== '' ? Number(fwVersion) : undefined;
-          const hwVersion = deviceDefaults.hardwareVersion;
-          nodeData.hardwareVersion = hwVersion && hwVersion !== '' ? Number(hwVersion) : undefined;
           nodeData.protocolVersion = getDefaultProtocolVersion(modelName);
           nodeData.supportsMulticastFilter = deviceDefaults.supportsMulticastFilter;
           nodeData.isRingCapable = deviceDefaults.isRingCapable;
@@ -624,8 +618,6 @@ export default function FlowEditor() {
           
           if (netDeviceDefaults) {
             nodeData.portCount = netDeviceDefaults.defaultPortCount;
-            nodeData.firmwareVersion = netDeviceDefaults.firmwareVersion && netDeviceDefaults.firmwareVersion !== '' ? Number(netDeviceDefaults.firmwareVersion) : undefined;
-            nodeData.hardwareVersion = netDeviceDefaults.hardwareVersion && netDeviceDefaults.hardwareVersion !== '' ? Number(netDeviceDefaults.hardwareVersion) : undefined;
             nodeData.protocolVersion = netDeviceDefaults.protocolVersion;
             nodeData.supportsOpticalPorts = netDeviceDefaults.supportsOpticalPorts;
             nodeData.defaultPortType = netDeviceDefaults.defaultPortType;
@@ -662,7 +654,6 @@ export default function FlowEditor() {
               nodeData.maxStations = getMaxStations(genericDeviceId);
             }
             
-            nodeData.firmwareVersion = genericDeviceDefaults.firmwareVersion && genericDeviceDefaults.firmwareVersion !== '' ? Number(genericDeviceDefaults.firmwareVersion) : undefined;
             nodeData.protocolVersion = getDefaultProtocolVersion(genericDeviceId);
             nodeData.supportsMulticastFilter = genericDeviceDefaults.supportsMulticastFilter;
             nodeData.isRingCapable = genericDeviceDefaults.isRingCapable;
@@ -1088,7 +1079,7 @@ export default function FlowEditor() {
     
     const nodeData = targetNode.data as any;
     const isSwitch = nodeData.stationType?.startsWith('switch-');
-    const isGenericDevice = !nodeData.modelName && !isSwitch;
+    const isGenericDevice = isGenericStation(nodeData);
     
     // ポート種別変更の影響を受けるエッジを検出
     const affectedEdges: Edge[] = [];
@@ -2438,8 +2429,7 @@ export default function FlowEditor() {
             const node = (nodes as Node[]).find(n => n.id === parameterDialog.nodeId);
             if (!node) return null;
             const nodeData = node.data as any;
-            const isGenericMaster = nodeData.modelName === 'generic-master' || 
-                                   (nodeData.stationType === 'master' && nodeData.label === '汎用マスタ局');
+            const isGenericMaster = isGenericStation(nodeData) && nodeData.stationType === 'master';
             return (
               <ParameterDialog
                 open={true}
@@ -2449,13 +2439,11 @@ export default function FlowEditor() {
                 currentData={{
                   portCount: nodeData.portCount,
                   maxStations: nodeData.maxStations,
-                  firmwareVersion: nodeData.firmwareVersion,
                   protocolVersion: nodeData.protocolVersion,
                   cyclicDataBytes: nodeData.cyclicDataBytes,
                   supportsMulticastFilter: nodeData.supportsMulticastFilter,
                   isRingCapable: nodeData.isRingCapable,
                   portsUsed: nodeData.portsUsed,
-                  hardwareVersion: nodeData.hardwareVersion,
                   cycleSetting: nodeData.cycleSetting,
                   forbiddenPortsConfigured: nodeData.forbiddenPortsConfigured,
                   isGenericMaster,

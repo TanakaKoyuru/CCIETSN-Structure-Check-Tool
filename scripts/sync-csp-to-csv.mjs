@@ -13,7 +13,7 @@
  * 以下は保護（上書きしない）：
  * - speed, speedOptions （手動で設定した値を保持）
  * - maxStations, defaultPortCount, minPorts, maxPorts, defaultPortType, supportsOpticalPorts
- * - supportsMulticastFilter, isRingCapable, firmwareVersion, protocolVersion, hardwareVersion
+ * - supportsMulticastFilter, isRingCapable, protocolVersion
  * - cycleSetting
  * - notes
  *
@@ -326,11 +326,11 @@ function updateDeviceRow(section, deviceObj, cspDevice, headerIndexMap) {
   };
   
   if (section === 'localRemote' || section === 'generic') {
-    // Local/Remote Devices: deviceId, deviceName, category, defaultClass, deviceClass, 
-    //                      cyclicDataBytes, defaultPortCount, minPorts, maxPorts, defaultPortType, 
-    //                      supportsOpticalPorts, speed, speedOptions, supportsMulticastFilter, isRingCapable, 
-    //                      firmwareVersion, protocolVersion, cycleSetting, notes
-    if (fields.length >= 19) {
+    // Local/Remote Devices: deviceId, deviceName, category, defaultClass, deviceClass,
+    //                      cyclicDataBytes, defaultPortCount, minPorts, maxPorts, defaultPortType,
+    //                      supportsOpticalPorts, speed, speedOptions, supportsMulticastFilter,
+    //                      isRingCapable, protocolVersion, cycleSetting, notes
+    if (fields.length >= 18) {
       setField('deviceName', cspDevice.modelName);
       setField('defaultClass', cspDevice.classDefault || 'A');
       const classOpts = getClassOptions(cspDevice) || cspDevice.classDefault || 'A';
@@ -350,11 +350,10 @@ function updateDeviceRow(section, deviceObj, cspDevice, headerIndexMap) {
       }
     }
   } else if (section === 'master') {
-    // Master Devices: deviceId, deviceName, category, defaultClass, deviceClass, maxStations, 
-    //                defaultPortCount, minPorts, maxPorts, defaultPortType, supportsOpticalPorts, 
-    //                speed, speedOptions, supportsMulticastFilter, isRingCapable, firmwareVersion, 
-    //                protocolVersion, hardwareVersion, notes
-    if (fields.length >= 19) {
+    // Master Devices: deviceId, deviceName, category, defaultClass, deviceClass, maxStations,
+    //                defaultPortCount, minPorts, maxPorts, defaultPortType, supportsOpticalPorts,
+    //                speed, speedOptions, supportsMulticastFilter, isRingCapable, protocolVersion, notes
+    if (fields.length >= 17) {
       setField('deviceName', cspDevice.modelName);
       setField('defaultClass', cspDevice.classDefault || 'A');
       const classOpts = getClassOptions(cspDevice) || cspDevice.classDefault || 'A';

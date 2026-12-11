@@ -19,54 +19,43 @@ const MXR_MODELS = [
 /**
  * 121局以上ライン接続対応機種の定義
  */
-const SUPPORTED_DEVICES_121_STATIONS = {
-  // ファームウェアバージョン10以降で対応
-  firmwareV10: [
-    'NZ2GN2S1-16D',
-    'NZ2GN2S1-32D',
-    'NZ2GN2B1-16D',
-    'NZ2GN2B1-32D',
-    'NZ2GNCF1-32D',
-    'NZ2GNCE3-32D',
-    'NZ2GN12A4-16D',
-    'NZ2GN12A4-16DE',
-    'NZ2GN2S1-16T',
-    'NZ2GN2S1-32T',
-    'NZ2GN2B1-16T',
-    'NZ2GN2B1-32T',
-    'NZ2GNCF1-32T',
-    'NZ2GN12A2-16T',
-    'NZ2GN2S1-16TE',
-    'NZ2GN2S1-32TE',
-    'NZ2GN2B1-16TE',
-    'NZ2GN2B1-32TE',
-    'NZ2GN12A2-16TE',
-    'NZ2GN2S1-32DT',
-    'NZ2GN2B1-32DT',
-    'NZ2GNCE3-32DT',
-    'NZ2GN12A42-16DT',
-    'NZ2GN2S1-32DTE',
-    'NZ2GN2B1-32DTE',
-    'NZ2GN12A42-16DTE',
-  ],
-  
-  // ファームウェアバージョン08以降で対応
-  firmwareV08: [
-    'NZ2GN2S-60AD4',
-    'NZ2GN2B-60AD4',
-    'NZ2GN2S-60DA4',
-    'NZ2GN2B-60DA4',
-  ],
-  
-  // ファームウェアバージョン00以降で対応（1Gbpsのみ）
-  firmwareV00: [
-    'MR-J5-G',
-    'MR-J5-G-RJ',
-    'MR-J5-G-LL',
-    'MR-J5W2-G',
-    'MR-J5W3-G',
-  ],
-};
+const SUPPORTED_DEVICES_121_STATIONS = [
+  'NZ2GN2S1-16D',
+  'NZ2GN2S1-32D',
+  'NZ2GN2B1-16D',
+  'NZ2GN2B1-32D',
+  'NZ2GNCF1-32D',
+  'NZ2GNCE3-32D',
+  'NZ2GN12A4-16D',
+  'NZ2GN12A4-16DE',
+  'NZ2GN2S1-16T',
+  'NZ2GN2S1-32T',
+  'NZ2GN2B1-16T',
+  'NZ2GN2B1-32T',
+  'NZ2GNCF1-32T',
+  'NZ2GN12A2-16T',
+  'NZ2GN2S1-16TE',
+  'NZ2GN2S1-32TE',
+  'NZ2GN2B1-16TE',
+  'NZ2GN2B1-32TE',
+  'NZ2GN12A2-16TE',
+  'NZ2GN2S1-32DT',
+  'NZ2GN2B1-32DT',
+  'NZ2GNCE3-32DT',
+  'NZ2GN12A42-16DT',
+  'NZ2GN2S1-32DTE',
+  'NZ2GN2B1-32DTE',
+  'NZ2GN12A42-16DTE',
+  'NZ2GN2S-60AD4',
+  'NZ2GN2B-60AD4',
+  'NZ2GN2S-60DA4',
+  'NZ2GN2B-60DA4',
+  'MR-J5-G',
+  'MR-J5-G-RJ',
+  'MR-J5-G-LL',
+  'MR-J5W2-G',
+  'MR-J5W3-G',
+];
 
 /**
  * マスタ局の特定ポートに接続されているノードを取得（BFS）
@@ -224,45 +213,13 @@ export function checkMXR121StationsLimit(
     console.log(`[MXR121] ${portName} 121局以上 → デバイスを分類`);
     
     // 121局以上の場合、デバイスを分類
-    const errorDevices: Node<FlowNodeData>[] = []; // 対応リスト外 または FW入力済み && 基準未満
-    const warningDevices: Node<FlowNodeData>[] = []; // 対応リスト内 && FW未入力、またはACサーボ
+    const errorDevices: Node<FlowNodeData>[] = [];
     
     classBDevices.forEach(node => {
       const nodeDeviceId = node.data?.label || '';
-      const firmwareVersion = node.data?.firmwareVersion;
-      
-      console.log(`[MXR121] デバイス: ${nodeDeviceId}, FW: ${firmwareVersion}, 型: ${typeof firmwareVersion}, 厳密等価0: ${firmwareVersion === 0}, 厳密等価undefined: ${firmwareVersion === undefined}`);
-      
-      // デバイスが各対応リストに存在するかチェック
-      const isInV10List = SUPPORTED_DEVICES_121_STATIONS.firmwareV10.includes(nodeDeviceId);
-      const isInV08List = SUPPORTED_DEVICES_121_STATIONS.firmwareV08.includes(nodeDeviceId);
-      const isInV00List = SUPPORTED_DEVICES_121_STATIONS.firmwareV00.includes(nodeDeviceId);
-      
-      // 対応リストにない機器 → 完全に非対応 → エラー
-      if (!isInV10List && !isInV08List && !isInV00List) {
+      if (!SUPPORTED_DEVICES_121_STATIONS.includes(nodeDeviceId)) {
         errorDevices.push(node);
         console.log(`  → 対応リスト外のためエラー対象に追加`);
-        return;
-      }
-      
-      // ACサーボ（V00系）→ 常に警告（数値入力では正確な判定不可）
-      if (isInV00List) {
-        warningDevices.push(node);
-        console.log(`  → ACサーボのため警告対象に追加`);
-        return;
-      }
-      
-      // V10/V08系：FW未入力 → 警告
-      if (firmwareVersion === undefined || firmwareVersion === 0) {
-        warningDevices.push(node);
-        console.log(`  → 警告対象に追加`);
-        return;
-      }
-      
-      // V10/V08系：FW入力済みだが基準未満 → エラー
-      if (!is121StationsSupportedWithVersion(nodeDeviceId, firmwareVersion)) {
-        errorDevices.push(node);
-        console.log(`  → FWバージョン不足のためエラー対象に追加`);
       }
     });
     
@@ -272,14 +229,12 @@ export function checkMXR121StationsLimit(
       const deviceMap = new Map<string, { count: number; stationNumbers: number[] }>();
       errorDevices.forEach(node => {
         const name = node.data?.label || '不明なデバイス';
-        const fw = node.data?.firmwareVersion !== undefined ? ` (FW: ${node.data.firmwareVersion})` : '';
-        const key = `${name}${fw}`;
         const stationNumber = node.data?.stationNumber;
         
-        if (!deviceMap.has(key)) {
-          deviceMap.set(key, { count: 0, stationNumbers: [] });
+        if (!deviceMap.has(name)) {
+          deviceMap.set(name, { count: 0, stationNumbers: [] });
         }
-        const entry = deviceMap.get(key)!;
+        const entry = deviceMap.get(name)!;
         entry.count++;
         if (stationNumber !== undefined) {
           entry.stationNumbers.push(stationNumber);
@@ -317,79 +272,14 @@ export function checkMXR121StationsLimit(
                  `MX-Rモデルでは、121局以上のライン接続非対応デバイスが含まれる場合、` +
                  `同一ポートの幹線上でClass B局の合計が121局以上となる構成はできません。\n\n` +
                  `対策：\n` +
-                 `1. 非対応デバイスのファームウェアを対応バージョンに更新する\n` +
-                 `2. Class B局の数を121局未満にする\n` +
-                 `3. 非対応デバイスを別のポートに配置する`,
+                 `1. Class B局の数を121局未満にする\n` +
+                 `2. 非対応デバイスを別のポートに配置する`,
       };
     }
-    
-    // エラー対象なし && 警告対象がある場合 → 警告（黄色）
-    if (warningDevices.length > 0) {
-      // デバイス名ごとに件数を集計
-      const deviceCounts = new Map<string, number>();
-      warningDevices.forEach(node => {
-        const deviceName = node.data?.label || '不明なデバイス';
-        deviceCounts.set(deviceName, (deviceCounts.get(deviceName) || 0) + 1);
-      });
-      
-      // デバイス名: 件数 の形式で表示
-      const warningDeviceList = Array.from(deviceCounts.entries())
-        .map(([name, count]) => `${name}: ${count}件`)
-        .join('\n');
-      
-      // ACサーボが含まれているかチェック
-      const hasAcServo = warningDevices.some(node => 
-        SUPPORTED_DEVICES_121_STATIONS.firmwareV00.includes(node.data?.label || '')
-      );
-      
-      // ACサーボ用の追加説明
-      const acServoNote = hasAcServo 
-        ? `\n\nACサーボ（MR-J5シリーズ）の場合:\nファームウェアバージョンF0以降が必要です。F0以降であることを確認してください。`
-        : '';
-      
-      return {
-        id: nanoid(),
-        severity: 'warning',
-        status: 'ALLOW_PENDING',
-        message: `MXRの${portName}で121局以上のClass B局（${classBCount}局）が接続されていますが、ファームウェアバージョンが未入力のデバイスがあります`,
-        nodeIds: [masterNode.id, ...warningDevices.map(n => n.id)],
-        edgeIds: [],
-        details: `ファームウェアバージョン未入力:\n${warningDeviceList}\n\n` +
-                 `MXRモデルで121局以上のライン接続を行う場合、デバイスのファームウェアバージョンによっては対応していない場合があります。${acServoNote}`,
-      };
-    }
-    
-    // すべてOK → このポートは問題なし
+    // 対応デバイスのみなら、このポートは問題なし
   }
   
   // すべてのポートで制約を満たしている場合
   console.log('[MXR121] すべてのポートでOK → null返却');
   return null;
-}
-
-/**
- * FWバージョン入力済みの場合の判定（内部用）
- */
-function is121StationsSupportedWithVersion(deviceId: string, firmwareVersion: number): boolean {
-  // ファームウェアバージョン0は未入力として扱う
-  if (firmwareVersion === 0) {
-    return false;
-  }
-  
-  // ファームウェアバージョン10以降対応機種
-  if (SUPPORTED_DEVICES_121_STATIONS.firmwareV10.includes(deviceId) && firmwareVersion >= 10) {
-    return true;
-  }
-  
-  // ファームウェアバージョン08以降対応機種
-  if (SUPPORTED_DEVICES_121_STATIONS.firmwareV08.includes(deviceId) && firmwareVersion >= 8) {
-    return true;
-  }
-  
-  // ファームウェアバージョン00以降対応機種（1Gbpsのみ）
-  if (SUPPORTED_DEVICES_121_STATIONS.firmwareV00.includes(deviceId) && firmwareVersion >= 0) {
-    return true;
-  }
-  
-  return false;
 }

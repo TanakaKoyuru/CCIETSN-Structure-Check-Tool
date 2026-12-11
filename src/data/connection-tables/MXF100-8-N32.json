@@ -6,8 +6,7 @@
   "topologyRestrictions": [
     {
       "topology": "RING",
-      "description": "MX-Fモデルはリング構成に対応していません",
-      "minFirmwareVersion": 2.0
+      "description": "MX-Fモデルはリング構成に対応していません"
     }
   ],
   "tables": {
