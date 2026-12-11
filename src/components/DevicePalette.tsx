@@ -84,6 +84,7 @@ const GENERIC_DEVICES: GenericDevice[] = [
   { id: 'generic-master', label: '汎用マスタ局', stationType: 'master', description: 'TSNマスタ局', speed: '1G', ports: 2, image: 'devices/generic-master.bmp' },
   { id: 'generic-local', label: '汎用ローカル局', stationType: 'local', description: 'TSNローカル局', deviceClass: 'B', speed: '1G', ports: 2, image: 'devices/generic-local.bmp' },
   { id: 'generic-remote', label: '汎用リモート局', stationType: 'remote', description: 'TSNリモート局', deviceClass: 'B', speed: '1G', ports: 2, image: 'devices/generic-remote.bmp' },
+  { id: 'MELSOFT-VIMA', label: 'MELSOFT-VIMA', stationType: 'remote', description: 'MELSOFT導入済みPC', deviceClass: 'B', speed: '1G', ports: 1, image: 'devices/vima.png' },
 ];
 
 /**

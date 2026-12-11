@@ -102,8 +102,10 @@ EMU4-HD1A-MB,EMU4-HD1A-MB,エネルギー計測ユニット,A,A,72,1,1,1,etherne
 EMU4-HM1-MB,EMU4-HM1-MB,エネルギー計測ユニット,A,A,72,1,1,1,ethernet,FALSE,1G,"100M,1G",FALSE,FALSE,2,BASIC,エネルギー計測ユニット
 EMU4-LG1-MB,EMU4-LG1-MB,エネルギー計測ユニット,A,A,72,1,1,1,ethernet,FALSE,1G,"100M,1G",FALSE,FALSE,2,BASIC,エネルギー計測ユニット
 MTR-SCU-G,MTR-SCU-G,リニアトラック制御ユニット,B,B,40,2,2,2,ethernet,FALSE,1G,"100M,1G",TRUE,TRUE,2,BASIC,リニアートラック制御ユニット
+MVTFC1-0448-00,MVTFC1-0448-00,その他,B,B,40,2,2,2,ethernet,FALSE,1G,"1G",TRUE,FALSE,2,BASIC,LED照明コントローラ（CSP classDefault=B）
 generic-local,汎用ローカル局,汎用機器,B,"A,B",256,2,1,2,ethernet,TRUE,1G,"100M,1G",TRUE,TRUE,2,BASIC,ユーザー定義汎用ローカル
 generic-remote,汎用リモート局,汎用機器,B,"A,B",256,2,1,2,ethernet,TRUE,1G,"100M,1G",TRUE,TRUE,2,BASIC,ユーザー定義汎用リモート
+MELSOFT-VIMA,MELSOFT-VIMA,ソフトウェア,B,"B",82,1,1,1,ethernet,FALSE,1G,"1G",TRUE,FALSE,2,BASIC,MELSOFT導入済みPC
 ,,,,,,,,,,,,,,,,,,
 # === Switch Devices ===,,,,,,,,,,,,,,,,,,
 # スイッチとして使用可能な機器,,,,,,,,,,,,,,,,,,

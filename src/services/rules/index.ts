@@ -9,6 +9,7 @@ import { checkMulticastSwitchPortConstraints } from './multicastSwitchPortRule';
 import { checkBABoundarySwitchConstraint } from './baBoundarySwitchRule';
 import { checkSwitchBoundaryCyclicDataRule } from './switchBoundaryCyclicDataRule';
 import { checkMXR121StationsLimit } from './mxr121StationsRule';
+import { checkVimaDependency } from './vimaRule';
 import { detectTopology } from '../../utils/autoLayout';
 import { getConnectionTable } from '../connectionTableLoader';
 import { nanoid } from 'nanoid';
@@ -660,6 +661,9 @@ export async function validateNetwork(
   communicationMode: 'unicast' | 'multicast' = 'unicast'
 ): Promise<NetworkValidationResult> {
   const results: ValidationResult[] = [];
+
+  results.push(...checkVimaDependency(nodes, edges, communicationMode));
+
   const checkedPairs = new Set<string>();
 
   // Phase 1: ネットワーク構造の基本検証

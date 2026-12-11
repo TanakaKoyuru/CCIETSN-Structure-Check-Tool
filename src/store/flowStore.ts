@@ -12,6 +12,7 @@ import { isMXR } from '../utils/mxrSupport';
 import { isGenericStation, normalizeLegacyGenericModelName } from '../utils/genericDevice';
 import { 
   getDefaultClass, 
+  getDeviceDefaults,
   canChangeClass, 
   getDeviceClass,
   getDefaultProtocolVersion,
@@ -244,7 +245,12 @@ export const useFlowStore = create<FlowStore>((set, get) => {
           }
           
           // CSV からデフォルトクラスとクラス変更可否を取得
-          const defaultClass = getDefaultClass(deviceId);
+          // CSV未登録機器は CSP の classDefault を優先する。
+          // getDefaultClass() は未登録IDに対して黙って 'A' を返すため、
+          // そのまま使うと Class B の機器が Class A になり誤ったエラーの原因になる。
+          const defaultClass = getDeviceDefaults(deviceId)
+            ? getDefaultClass(deviceId)
+            : (device.classDefault ?? getDefaultClass(deviceId));
           const canChange = canChangeClass(deviceId);
           initialDeviceClass = defaultClass;
           deviceClassOptions = canChange ? ['A', 'B'] : undefined;

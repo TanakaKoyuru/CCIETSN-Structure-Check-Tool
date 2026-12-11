@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-10T09:45:21.297Z",
-  "timestamp": 1796895921300,
+  "generatedAt": "2026-12-11T01:33:38.141Z",
+  "timestamp": 1796952818142,
   "master": {
     "description": "マスタ局",
     "count": 25,
@@ -560,7 +560,7 @@
   },
   "localRemote": {
     "description": "ローカル・リモート局",
-    "count": 74,
+    "count": 76,
     "devices": [
       {
         "deviceId": "RJ71GN11-T2",
@@ -2219,6 +2219,28 @@
         "notes": "リニアートラック制御ユニット"
       },
       {
+        "deviceId": "MVTFC1-0448-00",
+        "deviceName": "MVTFC1-0448-00",
+        "defaultPortCount": 2,
+        "minPorts": 2,
+        "maxPorts": 2,
+        "defaultPortType": "ethernet",
+        "supportsOpticalPorts": false,
+        "defaultClass": "B",
+        "deviceClass": "B",
+        "speed": "1G",
+        "speedOptions": [
+          "1G"
+        ],
+        "supportsMulticastFilter": true,
+        "isRingCapable": false,
+        "protocolVersion": 2,
+        "cycleSetting": "BASIC",
+        "cyclicDataBytes": 40,
+        "category": "その他",
+        "notes": "LED照明コントローラ（CSP classDefault=B）"
+      },
+      {
         "deviceId": "generic-local",
         "deviceName": "汎用ローカル局",
         "defaultPortCount": 2,
@@ -2263,6 +2285,28 @@
         "cyclicDataBytes": 256,
         "category": "汎用機器",
         "notes": "ユーザー定義汎用リモート"
+      },
+      {
+        "deviceId": "MELSOFT-VIMA",
+        "deviceName": "MELSOFT-VIMA",
+        "defaultPortCount": 1,
+        "minPorts": 1,
+        "maxPorts": 1,
+        "defaultPortType": "ethernet",
+        "supportsOpticalPorts": false,
+        "defaultClass": "B",
+        "deviceClass": "B",
+        "speed": "1G",
+        "speedOptions": [
+          "1G"
+        ],
+        "supportsMulticastFilter": true,
+        "isRingCapable": false,
+        "protocolVersion": 2,
+        "cycleSetting": "BASIC",
+        "cyclicDataBytes": 82,
+        "category": "ソフトウェア",
+        "notes": "MELSOFT導入済みPC"
       }
     ]
   },
@@ -2354,7 +2398,7 @@
     ]
   },
   "summary": {
-    "totalDevices": 103,
+    "totalDevices": 105,
     "categorizedBy": "CSP DeviceTypeDetail with fallback to manual entry"
   }
 }
