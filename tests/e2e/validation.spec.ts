@@ -22,12 +22,12 @@ for (const testCase of testCasesData.testCases) {
     const flowDataPath = path.join(__dirname, '../fixtures', testCase.flowDataPath);
     const flowData = JSON.parse(fs.readFileSync(flowDataPath, 'utf-8'));
     
-    // 3. ファイルアップロード経由でデータを読み込む（Import JSON）
+    // 3. ファイルアップロード経由でデータを読み込む（Import）
     const jsonBlob = JSON.stringify(flowData);
     
     // ファイル入力を作成してアップロード
     const fileChooserPromise = page.waitForEvent('filechooser');
-    await page.locator('button:has-text("Import JSON")').click();
+    await page.locator('button:has-text("Import")').click();
     const fileChooser = await fileChooserPromise;
     await fileChooser.setFiles({
       name: testCase.flowDataPath,
@@ -68,36 +68,3 @@ for (const testCase of testCasesData.testCases) {
     }
   });
 }
-
-test('legacy firmware and hardware fields are discarded on export', async ({ page }) => {
-  await page.goto('/');
-  await page.waitForLoadState('networkidle');
-
-  const fixturePath = path.join(__dirname, '../fixtures/ok-flowchart-MXR300-16 (local-Ver07).json');
-  const flowData = JSON.parse(fs.readFileSync(fixturePath, 'utf-8'));
-  flowData.nodes[0].data.hardwareVersion = 3;
-
-  const fileChooserPromise = page.waitForEvent('filechooser');
-  await page.locator('button:has-text("Import JSON")').click();
-  const fileChooser = await fileChooserPromise;
-  await fileChooser.setFiles({
-    name: path.basename(fixturePath),
-    mimeType: 'application/json',
-    buffer: Buffer.from(JSON.stringify(flowData))
-  });
-  await page.waitForTimeout(1500);
-
-  const downloadPromise = page.waitForEvent('download');
-  await page.locator('button:has-text("Export JSON")').click();
-  const download = await downloadPromise;
-  const exported = JSON.parse(fs.readFileSync((await download.path())!, 'utf-8'));
-
-  expect(exported.nodes).toHaveLength(flowData.nodes.length);
-  expect(exported.nodes.map((node: { data: { label: string } }) => node.data.label))
-    .toEqual(flowData.nodes.map((node: { data: { label: string } }) => node.data.label));
-  for (const node of exported.nodes) {
-    expect(node.data).not.toHaveProperty('firmwareVersion');
-    expect(node.data).not.toHaveProperty('hardwareVersion');
-  }
-  expect(exported.nodes[1].data.protocolVersion).toBe('2.0');
-});

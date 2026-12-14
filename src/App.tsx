@@ -1,16 +1,20 @@
 // SPDX-License-Identifier: Apache-2.0
 import { GitHub, Redo, Undo } from '@mui/icons-material';
-import { AppBar, Box, Button, IconButton, Toolbar, Tooltip, Typography } from '@mui/material';
-import { useCallback, useEffect } from 'react';
+import { Alert, AppBar, Box, Button, IconButton, Menu, MenuItem, Snackbar, Toolbar, Tooltip, Typography } from '@mui/material';
+import { useCallback, useEffect, useState } from 'react';
 import { ReactFlowProvider } from 'reactflow';
 
 import FlowEditor from './components/FlowEditor';
+import { loadCspIndex } from './services/cspLoader';
 import { useFlowStore } from './store/flowStore';
-import { exportAsJson } from './utils/exporters';
 import type { FlowSerializable } from './types/flow';
+import { exportAsGxWorks3Csv, exportAsJson } from './utils/exporters';
+import { createGxWorks3Csv, parseGxWorks3Csv } from './utils/gxWorks3Csv';
 
 export default function App() {
-  const { toSerializable, undo, redo, history, future, loadFromSerializable } = useFlowStore() as any;
+  const { toSerializable, undo, redo, history, future, loadFromSerializable } = useFlowStore();
+  const [csvNotice, setCsvNotice] = useState<{ severity: 'info' | 'error'; message: string } | null>(null);
+  const [exportMenuAnchor, setExportMenuAnchor] = useState<HTMLElement | null>(null);
 
   const handleImport = useCallback((file: File) => {
     const reader = new FileReader();
@@ -38,13 +42,36 @@ export default function App() {
     reader.readAsText(file);
   }, []);
 
-  const triggerFileDialog = () => {
+  const handleGxWorks3Import = useCallback(async (file: File) => {
+    try {
+      const [bytes, { devices }] = await Promise.all([file.arrayBuffer(), loadCspIndex()]);
+      const { flow, skippedExpansionUnits } = parseGxWorks3Csv(bytes, devices);
+      loadFromSerializable(flow);
+      setCsvNotice({
+        severity: 'info',
+        message: '局一覧を取り込みました。構成チェックの前に配線してください。'
+          + (skippedExpansionUnits ? ` 汎用増設ユニット${skippedExpansionUnits}台とその点数は取り込んでいません。` : '')
+      });
+    } catch (error) {
+      setCsvNotice({
+        severity: 'error',
+        message: `GX Works3用CSVを取り込めませんでした: ${error instanceof Error ? error.message : String(error)}`
+      });
+    }
+  }, [loadFromSerializable]);
+
+  const triggerImportDialog = () => {
     const input = document.createElement('input');
     input.type = 'file';
-    input.accept = 'application/json,.json';
+    input.accept = '.json,.csv,application/json,text/csv';
     input.onchange = () => {
       const file = input.files && input.files[0];
-      if (file) handleImport(file);
+      if (!file) return;
+      if (file.name.toLowerCase().endsWith('.csv')) {
+        void handleGxWorks3Import(file);
+      } else {
+        handleImport(file);
+      }
     };
     input.click();
   };
@@ -52,6 +79,24 @@ export default function App() {
   const handleExport = useCallback(() => {
     const data = toSerializable();
     exportAsJson(data, 'flowchart.json');
+  }, [toSerializable]);
+
+  const handleGxWorks3Export = useCallback(async () => {
+    try {
+      const flow = toSerializable();
+      const { devices } = await loadCspIndex();
+      const bytes = createGxWorks3Csv(flow, devices);
+      exportAsGxWorks3Csv(bytes);
+      setCsvNotice({
+        severity: 'info',
+        message: 'IPアドレスなどの未設定項目と配線は、GX Works3側で確認してください。'
+      });
+    } catch (error) {
+      setCsvNotice({
+        severity: 'error',
+        message: `GX Works3用CSVを出力できませんでした: ${error instanceof Error ? error.message : String(error)}`
+      });
+    }
   }, [toSerializable]);
 
   const handleUndo = useCallback(() => {
@@ -109,10 +154,30 @@ export default function App() {
             </span>
           </Tooltip>
           {/* Global class/speed toggles removed (always per-node now) */}
-          <Button color="inherit" size="small" onClick={triggerFileDialog} sx={{ mr: 1 }}>
-            Import JSON
+          <Button color="inherit" size="small" onClick={triggerImportDialog} sx={{ mr: 1 }}>
+            Import
           </Button>
-          <Button color="inherit" size="small" onClick={handleExport}>Export JSON</Button>
+          <Button
+            color="inherit"
+            size="small"
+            id="export-button"
+            aria-controls={exportMenuAnchor ? 'export-menu' : undefined}
+            aria-haspopup="menu"
+            aria-expanded={exportMenuAnchor ? 'true' : undefined}
+            onClick={event => setExportMenuAnchor(event.currentTarget)}
+          >
+            Export
+          </Button>
+          <Menu
+            id="export-menu"
+            anchorEl={exportMenuAnchor}
+            open={exportMenuAnchor !== null}
+            onClose={() => setExportMenuAnchor(null)}
+            MenuListProps={{ 'aria-labelledby': 'export-button' }}
+          >
+            <MenuItem onClick={() => { setExportMenuAnchor(null); handleExport(); }}>JSON</MenuItem>
+            <MenuItem onClick={() => { setExportMenuAnchor(null); void handleGxWorks3Export(); }}>GX Works3 CSV</MenuItem>
+          </Menu>
           <Tooltip title="GitHub Repository">
             <IconButton
               color="inherit"
@@ -134,6 +199,11 @@ export default function App() {
           <FlowEditor />
         </ReactFlowProvider>
       </Box>
+      <Snackbar open={csvNotice !== null} onClose={() => setCsvNotice(null)} anchorOrigin={{ vertical: 'bottom', horizontal: 'center' }}>
+        <Alert severity={csvNotice?.severity} onClose={() => setCsvNotice(null)}>
+          {csvNotice?.message}
+        </Alert>
+      </Snackbar>
     </Box>
   );
 }

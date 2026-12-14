@@ -63,6 +63,10 @@ DCOは、著作権を本プロジェクトへ譲渡するものではなく、�
 
 ## Project-Specific Changes / プロジェクト固有の変更
 
+Automated CI tests must directly verify CC-Link IE TSN configuration-check results. Tests unrelated to configuration checks are unnecessary; do not add them, and proactively remove existing ones. File-format, image, naming, and standalone UI-operation checks should be verified manually instead.
+
+CIの自動テストは、CC-Link IE TSNの構成チェック結果を直接検証するケースに限定します。構成チェックに関係ないテストケースは不要です。追加せず、既存ケースも積極的に削除してください。ファイル形式・画像・名称・単独のUI操作は手動で確認してください。
+
 When changing usage, development flow, JSON format, device data, connection tables, or validation rules, update the related documentation under `docs/` as needed.
 For detailed development procedures, see `docs/003_Development/_index.md`.
 

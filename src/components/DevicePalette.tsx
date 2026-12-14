@@ -113,7 +113,8 @@ export default function DevicePalette({ onPick, onBulkAdd, onHoverChange, hasMas
   useEffect(() => {
     setLoading(true); setError(null);
     loadCspIndex()
-      .then(idx => setDevices(idx.devices))
+      // MX-RのCSP+はMXコントローラ欄に表示するため、CSP機器一覧からは除外する。
+      .then(idx => setDevices(idx.devices.filter(d => !MX_CONTROLLERS.some(mx => mx.id === d.modelName))))
       .catch(e => setError(e?.message || 'failed to load csp index'))
       .finally(() => setLoading(false));
   }, []);

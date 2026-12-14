@@ -34,6 +34,10 @@ export interface CspDeviceSummary {
   r_b_defaultSize?: number;
   /** サイクリックデータサイズ: 受信ワード（word, 1word=2bytes） */
   r_w_defaultSize?: number;
+  /** サイクリックデータサイズ: 送信ビット（bit） */
+  s_b_defaultSize?: number;
+  /** サイクリックデータサイズ: 送信ワード（word） */
+  s_w_defaultSize?: number;
   /** 軸数（多軸一体サーボの場合、局数カウント時に使用） */
   axisCount?: number;
 }

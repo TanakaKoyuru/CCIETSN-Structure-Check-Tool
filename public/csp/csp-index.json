@@ -1,11 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-01-13T03:01:43.216Z",
+  "generatedAt": "2026-12-11T07:47:39.905Z",
   "devices": [
     {
       "id": "0x0001_FR-A800-F(-G)_1_en_CCLinkIETSN.CSPP",
       "modelName": "FR-A800-F(-G)",
-      "image": "csp/img/0x0001_FR-A800-F(-G)_1_en_CCLinkIETSN.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -39,7 +38,6 @@
     {
       "id": "0x0001_FR-A800-F(-G)_1_zh-Hans_CCLinkIETSN.CSPP",
       "modelName": "FR-A800-F(-G)",
-      "image": "csp/img/0x0001_FR-A800-F(-G)_1_zh-Hans_CCLinkIETSN.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -56,7 +54,6 @@
     {
       "id": "0x0001_FR-A800-GN_1_en.CSPP",
       "modelName": "FR-A800-GN",
-      "image": "csp/img/0x0001_FR-A800-GN_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -90,7 +87,6 @@
     {
       "id": "0x0001_FR-A800-GN_1_zh-Hans.CSPP",
       "modelName": "FR-A800-GN",
-      "image": "csp/img/0x0001_FR-A800-GN_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -107,7 +103,6 @@
     {
       "id": "0x0001_FR-E800-E_1_en.CSPP",
       "modelName": "FR-E800-E",
-      "image": "csp/img/0x0001_FR-E800-E_1_en.CSPP.png",
       "classDefault": "A",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General purpose Inverter",
@@ -133,7 +128,6 @@
     {
       "id": "0x0001_FR-E800-E_1_zh-Hans.CSPP",
       "modelName": "FR-E800-E",
-      "image": "csp/img/0x0001_FR-E800-E_1_zh-Hans.CSPP.png",
       "classDefault": "A",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用变频器",
@@ -146,7 +140,6 @@
     {
       "id": "0x0001_FR-E800-SCE_1_en.CSPP",
       "modelName": "FR-E800-SCE",
-      "image": "csp/img/0x0001_FR-E800-SCE_1_en.CSPP.png",
       "classDefault": "A",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General purpose Inverter",
@@ -172,7 +165,6 @@
     {
       "id": "0x0001_FR-E800-SCE_1_zh-Hans.CSPP",
       "modelName": "FR-E800-SCE",
-      "image": "csp/img/0x0001_FR-E800-SCE_1_zh-Hans.CSPP.png",
       "classDefault": "A",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用变频器",
@@ -185,7 +177,6 @@
     {
       "id": "0x0001_FR-F800-GN_1_en.CSPP",
       "modelName": "FR-F800-GN",
-      "image": "csp/img/0x0001_FR-F800-GN_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -219,7 +210,6 @@
     {
       "id": "0x0001_FR-F800-GN_1_zh-Hans.CSPP",
       "modelName": "FR-F800-GN",
-      "image": "csp/img/0x0001_FR-F800-GN_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -236,7 +226,6 @@
     {
       "id": "0x0000_NZ2GN12A2-16TE_1_en.CSPP",
       "modelName": "NZ2GN12A2-16TE",
-      "image": "csp/img/0x0000_NZ2GN12A2-16TE_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -253,7 +242,6 @@
     {
       "id": "0x0000_NZ2GN12A2-16T_1_en.CSPP",
       "modelName": "NZ2GN12A2-16T",
-      "image": "csp/img/0x0000_NZ2GN12A2-16T_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -270,7 +258,6 @@
     {
       "id": "0x0000_NZ2GN12A4-16DE_1_en.CSPP",
       "modelName": "NZ2GN12A4-16DE",
-      "image": "csp/img/0x0000_NZ2GN12A4-16DE_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -287,7 +274,6 @@
     {
       "id": "0x0000_NZ2GN12A4-16D_1_en.CSPP",
       "modelName": "NZ2GN12A4-16D",
-      "image": "csp/img/0x0000_NZ2GN12A4-16D_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -304,7 +290,6 @@
     {
       "id": "0x0000_NZ2GN12A42-16DTE_1_en.CSPP",
       "modelName": "NZ2GN12A42-16DTE",
-      "image": "csp/img/0x0000_NZ2GN12A42-16DTE_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -321,7 +306,6 @@
     {
       "id": "0x0000_NZ2GN12A42-16DT_1_en.CSPP",
       "modelName": "NZ2GN12A42-16DT",
-      "image": "csp/img/0x0000_NZ2GN12A42-16DT_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -338,7 +322,6 @@
     {
       "id": "0x0000_NZ2GN2B1-16D_1_en.CSPP",
       "modelName": "NZ2GN2B1-16D",
-      "image": "csp/img/0x0000_NZ2GN2B1-16D_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -355,7 +338,6 @@
     {
       "id": "0x0000_NZ2GN2B1-16TE_1_en.CSPP",
       "modelName": "NZ2GN2B1-16TE",
-      "image": "csp/img/0x0000_NZ2GN2B1-16TE_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -372,7 +354,6 @@
     {
       "id": "0x0000_NZ2GN2B1-16T_1_en.CSPP",
       "modelName": "NZ2GN2B1-16T",
-      "image": "csp/img/0x0000_NZ2GN2B1-16T_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -389,7 +370,6 @@
     {
       "id": "0x0000_NZ2GN2B1-32DTE_1_en.CSPP",
       "modelName": "NZ2GN2B1-32DTE",
-      "image": "csp/img/0x0000_NZ2GN2B1-32DTE_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -406,7 +386,6 @@
     {
       "id": "0x0000_NZ2GN2B1-32DT_1_en.CSPP",
       "modelName": "NZ2GN2B1-32DT",
-      "image": "csp/img/0x0000_NZ2GN2B1-32DT_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -423,7 +402,6 @@
     {
       "id": "0x0000_NZ2GN2B1-32D_1_en.CSPP",
       "modelName": "NZ2GN2B1-32D",
-      "image": "csp/img/0x0000_NZ2GN2B1-32D_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -440,7 +418,6 @@
     {
       "id": "0x0000_NZ2GN2B1-32TE_1_en.CSPP",
       "modelName": "NZ2GN2B1-32TE",
-      "image": "csp/img/0x0000_NZ2GN2B1-32TE_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -457,7 +434,6 @@
     {
       "id": "0x0000_NZ2GN2B1-32T_1_en.CSPP",
       "modelName": "NZ2GN2B1-32T",
-      "image": "csp/img/0x0000_NZ2GN2B1-32T_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -474,7 +450,6 @@
     {
       "id": "0x0000_NZ2GN2S1-16D_1_en.CSPP",
       "modelName": "NZ2GN2S1-16D",
-      "image": "csp/img/0x0000_NZ2GN2S1-16D_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -491,7 +466,6 @@
     {
       "id": "0x0000_NZ2GN2S1-16TE_1_en.CSPP",
       "modelName": "NZ2GN2S1-16TE",
-      "image": "csp/img/0x0000_NZ2GN2S1-16TE_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -508,7 +482,6 @@
     {
       "id": "0x0000_NZ2GN2S1-16T_1_en.CSPP",
       "modelName": "NZ2GN2S1-16T",
-      "image": "csp/img/0x0000_NZ2GN2S1-16T_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -525,7 +498,6 @@
     {
       "id": "0x0000_NZ2GN2S1-32DTE_1_en.CSPP",
       "modelName": "NZ2GN2S1-32DTE",
-      "image": "csp/img/0x0000_NZ2GN2S1-32DTE_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -542,7 +514,6 @@
     {
       "id": "0x0000_NZ2GN2S1-32DT_1_en.CSPP",
       "modelName": "NZ2GN2S1-32DT",
-      "image": "csp/img/0x0000_NZ2GN2S1-32DT_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -559,7 +530,6 @@
     {
       "id": "0x0000_NZ2GN2S1-32D_1_en.CSPP",
       "modelName": "NZ2GN2S1-32D",
-      "image": "csp/img/0x0000_NZ2GN2S1-32D_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -576,7 +546,6 @@
     {
       "id": "0x0000_NZ2GN2S1-32TE_1_en.CSPP",
       "modelName": "NZ2GN2S1-32TE",
-      "image": "csp/img/0x0000_NZ2GN2S1-32TE_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -593,7 +562,6 @@
     {
       "id": "0x0000_NZ2GN2S1-32T_1_en.CSPP",
       "modelName": "NZ2GN2S1-32T",
-      "image": "csp/img/0x0000_NZ2GN2S1-32T_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -610,7 +578,6 @@
     {
       "id": "0x0000_NZ2GNCE3-32DT_1_en.CSPP",
       "modelName": "NZ2GNCE3-32DT",
-      "image": "csp/img/0x0000_NZ2GNCE3-32DT_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -627,7 +594,6 @@
     {
       "id": "0x0000_NZ2GNCE3-32D_1_en.CSPP",
       "modelName": "NZ2GNCE3-32D",
-      "image": "csp/img/0x0000_NZ2GNCE3-32D_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -644,7 +610,6 @@
     {
       "id": "0x0000_NZ2GNCF1-32D_1_en.CSPP",
       "modelName": "NZ2GNCF1-32D",
-      "image": "csp/img/0x0000_NZ2GNCF1-32D_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -661,7 +626,6 @@
     {
       "id": "0x0000_NZ2GNCF1-32T_1_en.CSPP",
       "modelName": "NZ2GNCF1-32T",
-      "image": "csp/img/0x0000_NZ2GNCF1-32T_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1120,7 +1084,6 @@
     {
       "id": "0x0000_NZ2GN12A2-16TE_1_zh-Hans.CSPP",
       "modelName": "NZ2GN12A2-16TE",
-      "image": "csp/img/0x0000_NZ2GN12A2-16TE_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1137,7 +1100,6 @@
     {
       "id": "0x0000_NZ2GN12A2-16T_1_zh-Hans.CSPP",
       "modelName": "NZ2GN12A2-16T",
-      "image": "csp/img/0x0000_NZ2GN12A2-16T_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1154,7 +1116,6 @@
     {
       "id": "0x0000_NZ2GN12A4-16DE_1_zh-Hans.CSPP",
       "modelName": "NZ2GN12A4-16DE",
-      "image": "csp/img/0x0000_NZ2GN12A4-16DE_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1171,7 +1132,6 @@
     {
       "id": "0x0000_NZ2GN12A4-16D_1_zh-Hans.CSPP",
       "modelName": "NZ2GN12A4-16D",
-      "image": "csp/img/0x0000_NZ2GN12A4-16D_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1188,7 +1148,6 @@
     {
       "id": "0x0000_NZ2GN12A42-16DTE_1_zh-Hans.CSPP",
       "modelName": "NZ2GN12A42-16DTE",
-      "image": "csp/img/0x0000_NZ2GN12A42-16DTE_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1205,7 +1164,6 @@
     {
       "id": "0x0000_NZ2GN12A42-16DT_1_zh-Hans.CSPP",
       "modelName": "NZ2GN12A42-16DT",
-      "image": "csp/img/0x0000_NZ2GN12A42-16DT_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1222,7 +1180,6 @@
     {
       "id": "0x0000_NZ2GN2B1-16D_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2B1-16D",
-      "image": "csp/img/0x0000_NZ2GN2B1-16D_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1239,7 +1196,6 @@
     {
       "id": "0x0000_NZ2GN2B1-16TE_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2B1-16TE",
-      "image": "csp/img/0x0000_NZ2GN2B1-16TE_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1256,7 +1212,6 @@
     {
       "id": "0x0000_NZ2GN2B1-16T_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2B1-16T",
-      "image": "csp/img/0x0000_NZ2GN2B1-16T_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1273,7 +1228,6 @@
     {
       "id": "0x0000_NZ2GN2B1-32DTE_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2B1-32DTE",
-      "image": "csp/img/0x0000_NZ2GN2B1-32DTE_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1290,7 +1244,6 @@
     {
       "id": "0x0000_NZ2GN2B1-32DT_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2B1-32DT",
-      "image": "csp/img/0x0000_NZ2GN2B1-32DT_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1307,7 +1260,6 @@
     {
       "id": "0x0000_NZ2GN2B1-32D_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2B1-32D",
-      "image": "csp/img/0x0000_NZ2GN2B1-32D_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1324,7 +1276,6 @@
     {
       "id": "0x0000_NZ2GN2B1-32TE_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2B1-32TE",
-      "image": "csp/img/0x0000_NZ2GN2B1-32TE_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1341,7 +1292,6 @@
     {
       "id": "0x0000_NZ2GN2B1-32T_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2B1-32T",
-      "image": "csp/img/0x0000_NZ2GN2B1-32T_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1358,7 +1308,6 @@
     {
       "id": "0x0000_NZ2GN2S1-16D_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2S1-16D",
-      "image": "csp/img/0x0000_NZ2GN2S1-16D_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1375,7 +1324,6 @@
     {
       "id": "0x0000_NZ2GN2S1-16TE_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2S1-16TE",
-      "image": "csp/img/0x0000_NZ2GN2S1-16TE_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1392,7 +1340,6 @@
     {
       "id": "0x0000_NZ2GN2S1-16T_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2S1-16T",
-      "image": "csp/img/0x0000_NZ2GN2S1-16T_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1409,7 +1356,6 @@
     {
       "id": "0x0000_NZ2GN2S1-32DTE_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2S1-32DTE",
-      "image": "csp/img/0x0000_NZ2GN2S1-32DTE_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1426,7 +1372,6 @@
     {
       "id": "0x0000_NZ2GN2S1-32DT_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2S1-32DT",
-      "image": "csp/img/0x0000_NZ2GN2S1-32DT_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1443,7 +1388,6 @@
     {
       "id": "0x0000_NZ2GN2S1-32D_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2S1-32D",
-      "image": "csp/img/0x0000_NZ2GN2S1-32D_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1460,7 +1404,6 @@
     {
       "id": "0x0000_NZ2GN2S1-32TE_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2S1-32TE",
-      "image": "csp/img/0x0000_NZ2GN2S1-32TE_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1477,7 +1420,6 @@
     {
       "id": "0x0000_NZ2GN2S1-32T_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2S1-32T",
-      "image": "csp/img/0x0000_NZ2GN2S1-32T_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1494,7 +1436,6 @@
     {
       "id": "0x0000_NZ2GNCE3-32DT_1_zh-Hans.CSPP",
       "modelName": "NZ2GNCE3-32DT",
-      "image": "csp/img/0x0000_NZ2GNCE3-32DT_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1511,7 +1452,6 @@
     {
       "id": "0x0000_NZ2GNCE3-32D_1_zh-Hans.CSPP",
       "modelName": "NZ2GNCE3-32D",
-      "image": "csp/img/0x0000_NZ2GNCE3-32D_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1528,7 +1468,6 @@
     {
       "id": "0x0000_NZ2GNCF1-32D_1_zh-Hans.CSPP",
       "modelName": "NZ2GNCF1-32D",
-      "image": "csp/img/0x0000_NZ2GNCF1-32D_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1545,7 +1484,6 @@
     {
       "id": "0x0000_NZ2GNCF1-32T_1_zh-Hans.CSPP",
       "modelName": "NZ2GNCF1-32T",
-      "image": "csp/img/0x0000_NZ2GNCF1-32T_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1562,7 +1500,6 @@
     {
       "id": "0x0000_NZ2GNS12A2-14DT_1_en.CSPP",
       "modelName": "NZ2GNS12A2-14DT",
-      "image": "csp/img/0x0000_NZ2GNS12A2-14DT_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1596,7 +1533,6 @@
     {
       "id": "0x0000_NZ2GNS12A2-14DT_1_zh-Hans.CSPP",
       "modelName": "NZ2GNS12A2-14DT",
-      "image": "csp/img/0x0000_NZ2GNS12A2-14DT_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1613,7 +1549,6 @@
     {
       "id": "0x0000_NZ2GNS12A2-16DTE_1_en.CSPP",
       "modelName": "NZ2GNS12A2-16DTE",
-      "image": "csp/img/0x0000_NZ2GNS12A2-16DTE_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1647,7 +1582,6 @@
     {
       "id": "0x0000_NZ2GNS12A2-16DTE_1_zh-Hans.CSPP",
       "modelName": "NZ2GNS12A2-16DTE",
-      "image": "csp/img/0x0000_NZ2GNS12A2-16DTE_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1664,7 +1598,6 @@
     {
       "id": "0x0000_NZ2GNSS2-16DTE_1_en.CSPP",
       "modelName": "NZ2GNSS2-16DTE",
-      "image": "csp/img/0x0000_NZ2GNSS2-16DTE_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1698,7 +1631,6 @@
     {
       "id": "0x0000_NZ2GNSS2-16DTE_1_zh-Hans.CSPP",
       "modelName": "NZ2GNSS2-16DTE",
-      "image": "csp/img/0x0000_NZ2GNSS2-16DTE_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1715,7 +1647,6 @@
     {
       "id": "0x0000_NZ2GNSS2-8D_1_en.CSPP",
       "modelName": "NZ2GNSS2-8D",
-      "image": "csp/img/0x0000_NZ2GNSS2-8D_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1749,7 +1680,6 @@
     {
       "id": "0x0000_NZ2GNSS2-8D_1_zh-Hans.CSPP",
       "modelName": "NZ2GNSS2-8D",
-      "image": "csp/img/0x0000_NZ2GNSS2-8D_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1766,7 +1696,6 @@
     {
       "id": "0x0000_NZ2GNSS2-8TE_1_en.CSPP",
       "modelName": "NZ2GNSS2-8TE",
-      "image": "csp/img/0x0000_NZ2GNSS2-8TE_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1800,7 +1729,6 @@
     {
       "id": "0x0000_NZ2GNSS2-8TE_1_zh-Hans.CSPP",
       "modelName": "NZ2GNSS2-8TE",
-      "image": "csp/img/0x0000_NZ2GNSS2-8TE_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -1817,7 +1745,6 @@
     {
       "id": "0x0011_FX5-CCLGN-MS_1_en",
       "modelName": "FX5-CCLGN-MS",
-      "image": "csp/img/0x0011_FX5-CCLGN-MS_1_en.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "master/local module",
@@ -1843,7 +1770,6 @@
     {
       "id": "0x0017_EMU4-BD1A-MB_1_en.CSPP",
       "modelName": "EMU4-BD1A-MB",
-      "image": "csp/img/0x0017_EMU4-BD1A-MB_1_en.CSPP.png",
       "classDefault": "A",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "EnergyMeasuringUnit",
@@ -1869,7 +1795,6 @@
     {
       "id": "0x0017_EMU4-BM1-MB_1_en.CSPP",
       "modelName": "EMU4-BM1-MB",
-      "image": "csp/img/0x0017_EMU4-BM1-MB_1_en.CSPP.png",
       "classDefault": "A",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "EnergyMeasuringUnit",
@@ -1895,7 +1820,6 @@
     {
       "id": "0x0017_EMU4-CNT-MB_1_en.CSPP",
       "modelName": "EMU4-CNT-MB",
-      "image": "csp/img/0x0017_EMU4-CNT-MB_1_en.CSPP.png",
       "classDefault": "A",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "EnergyMeasuringUnit",
@@ -1934,7 +1858,6 @@
     {
       "id": "0x0017_EMU4-HD1A-MB_1_en.CSPP",
       "modelName": "EMU4-HD1A-MB",
-      "image": "csp/img/0x0017_EMU4-HD1A-MB_1_en.CSPP.png",
       "classDefault": "A",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "EnergyMeasuringUnit",
@@ -1960,7 +1883,6 @@
     {
       "id": "0x0017_EMU4-HM1-MB_1_en.CSPP",
       "modelName": "EMU4-HM1-MB",
-      "image": "csp/img/0x0017_EMU4-HM1-MB_1_en.CSPP.png",
       "classDefault": "A",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "EnergyMeasuringUnit",
@@ -1986,7 +1908,6 @@
     {
       "id": "0x0017_EMU4-LG1-MB_1_en.CSPP",
       "modelName": "EMU4-LG1-MB",
-      "image": "csp/img/0x0017_EMU4-LG1-MB_1_en.CSPP.png",
       "classDefault": "A",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "EnergyMeasuringUnit",
@@ -2012,7 +1933,6 @@
     {
       "id": "0x0002_MR-J5-G-LL_19_en.CSPP",
       "modelName": "MR-J5-G-LL",
-      "image": "csp/img/0x0002_MR-J5-G-LL_19_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2046,7 +1966,6 @@
     {
       "id": "0x0002_MR-J5-G-LL_19_zh-Hans.CSPP",
       "modelName": "MR-J5-G-LL",
-      "image": "csp/img/0x0002_MR-J5-G-LL_19_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2063,7 +1982,6 @@
     {
       "id": "0x0002_MR-J5-G-LL_21_en.CSPP",
       "modelName": "MR-J5-G-LL",
-      "image": "csp/img/0x0002_MR-J5-G-LL_21_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2080,7 +1998,6 @@
     {
       "id": "0x0002_MR-J5-G-LL_21_ja.CSPP",
       "modelName": "MR-J5-G-LL",
-      "image": "csp/img/0x0002_MR-J5-G-LL_21_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2097,7 +2014,6 @@
     {
       "id": "0x0002_MR-J5-G-LL_21_zh-Hans.CSPP",
       "modelName": "MR-J5-G-LL",
-      "image": "csp/img/0x0002_MR-J5-G-LL_21_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2114,7 +2030,6 @@
     {
       "id": "0x0002_MR-J5-G-LL_22_en.CSPP",
       "modelName": "MR-J5-G-LL",
-      "image": "csp/img/0x0002_MR-J5-G-LL_22_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2131,7 +2046,6 @@
     {
       "id": "0x0002_MR-J5-G-LL_22_ja.CSPP",
       "modelName": "MR-J5-G-LL",
-      "image": "csp/img/0x0002_MR-J5-G-LL_22_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2148,7 +2062,6 @@
     {
       "id": "0x0002_MR-J5-G-LL_22_zh-Hans.CSPP",
       "modelName": "MR-J5-G-LL",
-      "image": "csp/img/0x0002_MR-J5-G-LL_22_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2165,7 +2078,6 @@
     {
       "id": "0x0002_MR-J5W2-G_1_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_1_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -2192,7 +2104,6 @@
     {
       "id": "0x0002_MR-J5W2-G_1_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -2205,7 +2116,6 @@
     {
       "id": "0x0002_MR-J5W2-G_11_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_11_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -2218,7 +2128,6 @@
     {
       "id": "0x0002_MR-J5W2-G_11_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_11_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -2232,7 +2141,6 @@
     {
       "id": "0x0002_MR-J5W2-G_11_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_11_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -2245,7 +2153,6 @@
     {
       "id": "0x0002_MR-J5W2-G_12_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_12_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -2258,7 +2165,6 @@
     {
       "id": "0x0002_MR-J5W2-G_12_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_12_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -2272,7 +2178,6 @@
     {
       "id": "0x0002_MR-J5W2-G_12_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_12_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -2285,7 +2190,6 @@
     {
       "id": "0x0002_MR-J5W2-G_13_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_13_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -2298,7 +2202,6 @@
     {
       "id": "0x0002_MR-J5W2-G_13_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_13_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -2312,7 +2215,6 @@
     {
       "id": "0x0002_MR-J5W2-G_13_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_13_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -2325,7 +2227,6 @@
     {
       "id": "0x0002_MR-J5W2-G_14_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_14_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2342,7 +2243,6 @@
     {
       "id": "0x0002_MR-J5W2-G_14_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_14_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2360,7 +2260,6 @@
     {
       "id": "0x0002_MR-J5W2-G_14_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_14_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2377,7 +2276,6 @@
     {
       "id": "0x0002_MR-J5W2-G_15_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_15_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2394,7 +2292,6 @@
     {
       "id": "0x0002_MR-J5W2-G_15_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_15_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2412,7 +2309,6 @@
     {
       "id": "0x0002_MR-J5W2-G_15_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_15_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2429,7 +2325,6 @@
     {
       "id": "0x0002_MR-J5W2-G_16_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_16_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2446,7 +2341,6 @@
     {
       "id": "0x0002_MR-J5W2-G_16_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_16_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2464,7 +2358,6 @@
     {
       "id": "0x0002_MR-J5W2-G_16_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_16_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2481,7 +2374,6 @@
     {
       "id": "0x0002_MR-J5W2-G_2_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_2_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -2494,7 +2386,6 @@
     {
       "id": "0x0002_MR-J5W2-G_2_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_2_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -2508,7 +2399,6 @@
     {
       "id": "0x0002_MR-J5W2-G_2_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_2_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -2521,7 +2411,6 @@
     {
       "id": "0x0002_MR-J5W2-G_4_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_4_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -2534,7 +2423,6 @@
     {
       "id": "0x0002_MR-J5W2-G_4_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_4_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -2548,7 +2436,6 @@
     {
       "id": "0x0002_MR-J5W2-G_4_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_4_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -2561,7 +2448,6 @@
     {
       "id": "0x0002_MR-J5W2-G_6_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_6_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -2574,7 +2460,6 @@
     {
       "id": "0x0002_MR-J5W2-G_6_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_6_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -2588,7 +2473,6 @@
     {
       "id": "0x0002_MR-J5W2-G_6_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_6_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -2601,7 +2485,6 @@
     {
       "id": "0x0002_MR-J5W2-G_7_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_7_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -2614,7 +2497,6 @@
     {
       "id": "0x0002_MR-J5W2-G_7_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_7_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -2628,7 +2510,6 @@
     {
       "id": "0x0002_MR-J5W2-G_7_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_7_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -2641,7 +2522,6 @@
     {
       "id": "0x0002_MR-J5W2-G_8_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_8_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -2654,7 +2534,6 @@
     {
       "id": "0x0002_MR-J5W2-G_8_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_8_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -2668,7 +2547,6 @@
     {
       "id": "0x0002_MR-J5W2-G_8_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_8_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -2681,7 +2559,6 @@
     {
       "id": "0x0002_MR-J5W2-G_9_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_9_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -2694,7 +2571,6 @@
     {
       "id": "0x0002_MR-J5W2-G_9_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_9_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -2708,7 +2584,6 @@
     {
       "id": "0x0002_MR-J5W2-G_9_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_9_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -2721,7 +2596,6 @@
     {
       "id": "0x0002_MR-J5W3-G_1_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_1_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -2748,7 +2622,6 @@
     {
       "id": "0x0002_MR-J5W3-G_1_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -2761,7 +2634,6 @@
     {
       "id": "0x0002_MR-J5W3-G_11_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_11_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -2774,7 +2646,6 @@
     {
       "id": "0x0002_MR-J5W3-G_11_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_11_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -2788,7 +2659,6 @@
     {
       "id": "0x0002_MR-J5W3-G_11_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_11_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -2801,7 +2671,6 @@
     {
       "id": "0x0002_MR-J5W3-G_12_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_12_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -2814,7 +2683,6 @@
     {
       "id": "0x0002_MR-J5W3-G_12_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_12_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -2828,7 +2696,6 @@
     {
       "id": "0x0002_MR-J5W3-G_12_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_12_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -2841,7 +2708,6 @@
     {
       "id": "0x0002_MR-J5W3-G_13_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_13_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -2854,7 +2720,6 @@
     {
       "id": "0x0002_MR-J5W3-G_13_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_13_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -2868,7 +2733,6 @@
     {
       "id": "0x0002_MR-J5W3-G_13_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_13_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -2881,7 +2745,6 @@
     {
       "id": "0x0002_MR-J5W3-G_14_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_14_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2898,7 +2761,6 @@
     {
       "id": "0x0002_MR-J5W3-G_14_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_14_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2916,7 +2778,6 @@
     {
       "id": "0x0002_MR-J5W3-G_14_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_14_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2933,7 +2794,6 @@
     {
       "id": "0x0002_MR-J5W3-G_15_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_15_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2950,7 +2810,6 @@
     {
       "id": "0x0002_MR-J5W3-G_15_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_15_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2968,7 +2827,6 @@
     {
       "id": "0x0002_MR-J5W3-G_15_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_15_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -2985,7 +2843,6 @@
     {
       "id": "0x0002_MR-J5W3-G_16_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_16_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3002,7 +2859,6 @@
     {
       "id": "0x0002_MR-J5W3-G_16_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_16_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3020,7 +2876,6 @@
     {
       "id": "0x0002_MR-J5W3-G_16_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_16_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3037,7 +2892,6 @@
     {
       "id": "0x0002_MR-J5W3-G_2_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_2_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -3050,7 +2904,6 @@
     {
       "id": "0x0002_MR-J5W3-G_2_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_2_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -3064,7 +2917,6 @@
     {
       "id": "0x0002_MR-J5W3-G_2_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_2_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -3077,7 +2929,6 @@
     {
       "id": "0x0002_MR-J5W3-G_4_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_4_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -3090,7 +2941,6 @@
     {
       "id": "0x0002_MR-J5W3-G_4_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_4_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -3104,7 +2954,6 @@
     {
       "id": "0x0002_MR-J5W3-G_4_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_4_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -3117,7 +2966,6 @@
     {
       "id": "0x0002_MR-J5W3-G_6_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_6_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -3130,7 +2978,6 @@
     {
       "id": "0x0002_MR-J5W3-G_6_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_6_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -3144,7 +2991,6 @@
     {
       "id": "0x0002_MR-J5W3-G_6_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_6_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -3157,7 +3003,6 @@
     {
       "id": "0x0002_MR-J5W3-G_7_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_7_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -3170,7 +3015,6 @@
     {
       "id": "0x0002_MR-J5W3-G_7_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_7_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -3184,7 +3028,6 @@
     {
       "id": "0x0002_MR-J5W3-G_7_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_7_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -3197,7 +3040,6 @@
     {
       "id": "0x0002_MR-J5W3-G_8_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_8_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -3210,7 +3052,6 @@
     {
       "id": "0x0002_MR-J5W3-G_8_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_8_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -3224,7 +3065,6 @@
     {
       "id": "0x0002_MR-J5W3-G_8_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_8_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -3237,7 +3077,6 @@
     {
       "id": "0x0002_MR-J5W3-G_9_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_9_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -3250,7 +3089,6 @@
     {
       "id": "0x0002_MR-J5W3-G_9_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_9_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -3264,7 +3102,6 @@
     {
       "id": "0x0002_MR-J5W3-G_9_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_9_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -3290,7 +3127,6 @@
     {
       "id": "0x0000_NZ2AW1GNAL_1_en.CSPP",
       "modelName": "NZ2AW1GNAL",
-      "image": "csp/img/0x0000_NZ2AW1GNAL_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3324,7 +3160,6 @@
     {
       "id": "0x0000_NZ2AW1GNAL_1_zh-Hans.CSPP",
       "modelName": "NZ2AW1GNAL",
-      "image": "csp/img/0x0000_NZ2AW1GNAL_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3341,7 +3176,6 @@
     {
       "id": "0x0000_NZ2GN2B-60AD4_1_en.CSPP",
       "modelName": "NZ2GN2B-60AD4",
-      "image": "csp/img/0x0000_NZ2GN2B-60AD4_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3375,7 +3209,6 @@
     {
       "id": "0x0000_NZ2GN2B-60AD4_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2B-60AD4",
-      "image": "csp/img/0x0000_NZ2GN2B-60AD4_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3392,7 +3225,6 @@
     {
       "id": "0x0000_NZ2GN2B-60DA4_1_en.CSPP",
       "modelName": "NZ2GN2B-60DA4",
-      "image": "csp/img/0x0000_NZ2GN2B-60DA4_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3426,7 +3258,6 @@
     {
       "id": "0x0000_NZ2GN2B-60DA4_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2B-60DA4",
-      "image": "csp/img/0x0000_NZ2GN2B-60DA4_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3443,7 +3274,6 @@
     {
       "id": "0x0000_NZ2GN2S-60AD4_1_en.CSPP",
       "modelName": "NZ2GN2S-60AD4",
-      "image": "csp/img/0x0000_NZ2GN2S-60AD4_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3477,7 +3307,6 @@
     {
       "id": "0x0000_NZ2GN2S-60AD4_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2S-60AD4",
-      "image": "csp/img/0x0000_NZ2GN2S-60AD4_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3494,7 +3323,6 @@
     {
       "id": "0x0000_NZ2GN2S-60DA4_1_en.CSPP",
       "modelName": "NZ2GN2S-60DA4",
-      "image": "csp/img/0x0000_NZ2GN2S-60DA4_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3528,7 +3356,6 @@
     {
       "id": "0x0000_NZ2GN2S-60DA4_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2S-60DA4",
-      "image": "csp/img/0x0000_NZ2GN2S-60DA4_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3545,7 +3372,6 @@
     {
       "id": "0x0000_NZ2GN2S-D41D01_1_en.CSPP",
       "modelName": "NZ2GN2S-D41D01",
-      "image": "csp/img/0x0000_NZ2GN2S-D41D01_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3579,7 +3405,6 @@
     {
       "id": "0x0000_NZ2GN2S-D41D01_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2S-D41D01",
-      "image": "csp/img/0x0000_NZ2GN2S-D41D01_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3596,7 +3421,6 @@
     {
       "id": "0x0000_NZ2GN2S-D41P01_1_en.CSPP",
       "modelName": "NZ2GN2S-D41P01",
-      "image": "csp/img/0x0000_NZ2GN2S-D41P01_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3630,7 +3454,6 @@
     {
       "id": "0x0000_NZ2GN2S-D41P01_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2S-D41P01",
-      "image": "csp/img/0x0000_NZ2GN2S-D41P01_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3647,7 +3470,6 @@
     {
       "id": "0x0000_NZ2GN2S-D41PD02_1_en.CSPP",
       "modelName": "NZ2GN2S-D41PD02",
-      "image": "csp/img/0x0000_NZ2GN2S-D41PD02_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3681,7 +3503,6 @@
     {
       "id": "0x0000_NZ2GN2S-D41PD02_1_zh-Hans.CSPP",
       "modelName": "NZ2GN2S-D41PD02",
-      "image": "csp/img/0x0000_NZ2GN2S-D41PD02_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -3698,7 +3519,6 @@
     {
       "id": "0x0000_NZ81GN11-SX_1_en.CSPP",
       "modelName": "NZ81GN11-SX",
-      "image": "csp/img/0x0000_NZ81GN11-SX_1_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "Network Interface Board",
@@ -3724,7 +3544,6 @@
     {
       "id": "0x0000_NZ81GN11-T2_1_en.CSPP",
       "modelName": "NZ81GN11-T2",
-      "image": "csp/img/0x0000_NZ81GN11-T2_1_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "Network Interface Board",
@@ -3750,7 +3569,6 @@
     {
       "id": "0x0000_RJ71GN11-EIP(T+E)_1_en",
       "modelName": "RJ71GN11-EIP(T+E)",
-      "image": "csp/img/0x0000_RJ71GN11-EIP(T+E)_1_en.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "master/local module",
@@ -3776,7 +3594,6 @@
     {
       "id": "0x0000_RJ71GN11-EIP(T+E)_1_zh-Hans",
       "modelName": "RJ71GN11-EIP(T+E)",
-      "image": "csp/img/0x0000_RJ71GN11-EIP(T+E)_1_zh-Hans.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "主站/本地站模块",
@@ -3789,7 +3606,6 @@
     {
       "id": "0x0000_RJ71GN11-SX_1_en",
       "modelName": "RJ71GN11-SX",
-      "image": "csp/img/0x0000_RJ71GN11-SX_1_en.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "master/local module",
@@ -3815,7 +3631,6 @@
     {
       "id": "0x0000_RJ71GN11-SX_1_zh-Hans",
       "modelName": "RJ71GN11-SX",
-      "image": "csp/img/0x0000_RJ71GN11-SX_1_zh-Hans.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "主站/本地站模块",
@@ -3828,7 +3643,6 @@
     {
       "id": "0x0000_RJ71GN11-T2_1_en",
       "modelName": "RJ71GN11-T2",
-      "image": "csp/img/0x0000_RJ71GN11-T2_1_en.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "master/local module",
@@ -3854,7 +3668,6 @@
     {
       "id": "0x0000_RJ71GN11-T2_1_zh-Hans",
       "modelName": "RJ71GN11-T2",
-      "image": "csp/img/0x0000_RJ71GN11-T2_1_zh-Hans.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "主站/本地站模块",
@@ -3867,7 +3680,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_11_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_11_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -3893,7 +3705,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_11_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_11_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -3906,7 +3717,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_12_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_12_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -3919,7 +3729,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_12_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_12_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -3932,7 +3741,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_12_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_12_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -3945,7 +3753,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_13_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_13_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -3958,7 +3765,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_13_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_13_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -3971,7 +3777,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_13_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_13_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -3984,7 +3789,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_14_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_14_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4001,7 +3805,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_14_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_14_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4018,7 +3821,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_14_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_14_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4035,7 +3837,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_15_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_15_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4052,7 +3853,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_15_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_15_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4069,7 +3869,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_15_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_15_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4086,7 +3885,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_16_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_16_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4103,7 +3901,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_16_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_16_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4120,7 +3917,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_16_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_16_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4137,7 +3933,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_17_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_17_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4154,7 +3949,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_17_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_17_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4171,7 +3965,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_17_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_17_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4188,7 +3981,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_18_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_18_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4205,7 +3997,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_18_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_18_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4222,7 +4013,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_18_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_18_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4239,7 +4029,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_19_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_19_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4256,7 +4045,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_19_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_19_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4273,7 +4061,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_19_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_19_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4290,7 +4077,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_2_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_2_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -4303,7 +4089,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_2_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_2_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -4316,7 +4101,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_2_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_2_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -4329,7 +4113,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_21_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_21_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4346,7 +4129,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_21_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_21_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4363,7 +4145,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_21_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_21_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4380,7 +4161,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_22_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_22_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4397,7 +4177,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_22_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_22_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4414,7 +4193,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_22_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_22_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4431,7 +4209,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_4_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_4_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -4444,7 +4221,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_4_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_4_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -4457,7 +4233,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_4_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_4_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -4470,7 +4245,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_6_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_6_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -4483,7 +4257,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_6_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_6_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -4496,7 +4269,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_6_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_6_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -4509,7 +4281,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_7_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_7_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -4522,7 +4293,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_7_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_7_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -4535,7 +4305,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_7_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_7_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -4548,7 +4317,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_8_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_8_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -4561,7 +4329,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_8_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_8_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -4574,7 +4341,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_8_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_8_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -4587,7 +4353,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_9_en.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_9_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -4600,7 +4365,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_9_ja.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_9_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -4613,7 +4377,6 @@
     {
       "id": "0x0002_MR-J5-G-RJ_9_zh-Hans.CSPP",
       "modelName": "MR-J5-G-RJ",
-      "image": "csp/img/0x0002_MR-J5-G-RJ_9_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -4626,7 +4389,6 @@
     {
       "id": "0x0002_MR-J5-G_1_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_1_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -4652,7 +4414,6 @@
     {
       "id": "0x0002_MR-J5-G_1_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -4665,7 +4426,6 @@
     {
       "id": "0x0002_MR-J5-G_11_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_11_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -4678,7 +4438,6 @@
     {
       "id": "0x0002_MR-J5-G_11_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_11_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -4691,7 +4450,6 @@
     {
       "id": "0x0002_MR-J5-G_11_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_11_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -4704,7 +4462,6 @@
     {
       "id": "0x0002_MR-J5-G_12_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_12_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -4717,7 +4474,6 @@
     {
       "id": "0x0002_MR-J5-G_12_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_12_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -4730,7 +4486,6 @@
     {
       "id": "0x0002_MR-J5-G_12_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_12_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -4743,7 +4498,6 @@
     {
       "id": "0x0002_MR-J5-G_13_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_13_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -4756,7 +4510,6 @@
     {
       "id": "0x0002_MR-J5-G_13_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_13_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -4769,7 +4522,6 @@
     {
       "id": "0x0002_MR-J5-G_13_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_13_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -4782,7 +4534,6 @@
     {
       "id": "0x0002_MR-J5-G_14_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_14_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4799,7 +4550,6 @@
     {
       "id": "0x0002_MR-J5-G_14_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_14_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4816,7 +4566,6 @@
     {
       "id": "0x0002_MR-J5-G_14_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_14_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4833,7 +4582,6 @@
     {
       "id": "0x0002_MR-J5-G_15_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_15_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4850,7 +4598,6 @@
     {
       "id": "0x0002_MR-J5-G_15_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_15_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4867,7 +4614,6 @@
     {
       "id": "0x0002_MR-J5-G_15_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_15_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4884,7 +4630,6 @@
     {
       "id": "0x0002_MR-J5-G_16_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_16_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4901,7 +4646,6 @@
     {
       "id": "0x0002_MR-J5-G_16_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_16_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4918,7 +4662,6 @@
     {
       "id": "0x0002_MR-J5-G_16_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_16_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4935,7 +4678,6 @@
     {
       "id": "0x0002_MR-J5-G_17_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_17_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4952,7 +4694,6 @@
     {
       "id": "0x0002_MR-J5-G_17_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_17_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4969,7 +4710,6 @@
     {
       "id": "0x0002_MR-J5-G_17_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_17_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -4986,7 +4726,6 @@
     {
       "id": "0x0002_MR-J5-G_18_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_18_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5003,7 +4742,6 @@
     {
       "id": "0x0002_MR-J5-G_18_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_18_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5020,7 +4758,6 @@
     {
       "id": "0x0002_MR-J5-G_18_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_18_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5037,7 +4774,6 @@
     {
       "id": "0x0002_MR-J5-G_19_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_19_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5054,7 +4790,6 @@
     {
       "id": "0x0002_MR-J5-G_19_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_19_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5071,7 +4806,6 @@
     {
       "id": "0x0002_MR-J5-G_19_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_19_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5088,7 +4822,6 @@
     {
       "id": "0x0002_MR-J5-G_2_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_2_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -5101,7 +4834,6 @@
     {
       "id": "0x0002_MR-J5-G_2_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_2_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -5114,7 +4846,6 @@
     {
       "id": "0x0002_MR-J5-G_2_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_2_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -5127,7 +4858,6 @@
     {
       "id": "0x0002_MR-J5-G_21_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_21_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5144,7 +4874,6 @@
     {
       "id": "0x0002_MR-J5-G_21_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_21_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5161,7 +4890,6 @@
     {
       "id": "0x0002_MR-J5-G_21_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_21_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5178,7 +4906,6 @@
     {
       "id": "0x0002_MR-J5-G_22_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_22_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5195,7 +4922,6 @@
     {
       "id": "0x0002_MR-J5-G_22_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_22_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5212,7 +4938,6 @@
     {
       "id": "0x0002_MR-J5-G_22_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_22_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5229,7 +4954,6 @@
     {
       "id": "0x0002_MR-J5-G_4_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_4_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -5242,7 +4966,6 @@
     {
       "id": "0x0002_MR-J5-G_4_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_4_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -5255,7 +4978,6 @@
     {
       "id": "0x0002_MR-J5-G_4_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_4_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -5268,7 +4990,6 @@
     {
       "id": "0x0002_MR-J5-G_6_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_6_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -5281,7 +5002,6 @@
     {
       "id": "0x0002_MR-J5-G_6_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_6_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -5294,7 +5014,6 @@
     {
       "id": "0x0002_MR-J5-G_6_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_6_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -5307,7 +5026,6 @@
     {
       "id": "0x0002_MR-J5-G_7_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_7_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -5320,7 +5038,6 @@
     {
       "id": "0x0002_MR-J5-G_7_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_7_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -5333,7 +5050,6 @@
     {
       "id": "0x0002_MR-J5-G_7_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_7_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -5346,7 +5062,6 @@
     {
       "id": "0x0002_MR-J5-G_8_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_8_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -5359,7 +5074,6 @@
     {
       "id": "0x0002_MR-J5-G_8_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_8_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -5372,7 +5086,6 @@
     {
       "id": "0x0002_MR-J5-G_8_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_8_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -5385,7 +5098,6 @@
     {
       "id": "0x0002_MR-J5-G_9_en.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_9_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -5398,7 +5110,6 @@
     {
       "id": "0x0002_MR-J5-G_9_ja.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_9_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -5411,7 +5122,6 @@
     {
       "id": "0x0002_MR-J5-G_9_zh-Hans.CSPP",
       "modelName": "MR-J5-G",
-      "image": "csp/img/0x0002_MR-J5-G_9_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -5424,7 +5134,6 @@
     {
       "id": "0x0002_MR-J5D1-G_11_en.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_11_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -5450,7 +5159,6 @@
     {
       "id": "0x0002_MR-J5D1-G_11_zh-Hans.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_11_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -5463,7 +5171,6 @@
     {
       "id": "0x0002_MR-J5D1-G_12_en.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_12_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -5476,7 +5183,6 @@
     {
       "id": "0x0002_MR-J5D1-G_12_ja.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_12_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -5489,7 +5195,6 @@
     {
       "id": "0x0002_MR-J5D1-G_12_zh-Hans.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_12_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -5502,7 +5207,6 @@
     {
       "id": "0x0002_MR-J5D1-G_13_en.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_13_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -5515,7 +5219,6 @@
     {
       "id": "0x0002_MR-J5D1-G_13_ja.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_13_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -5528,7 +5231,6 @@
     {
       "id": "0x0002_MR-J5D1-G_13_zh-Hans.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_13_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -5541,7 +5243,6 @@
     {
       "id": "0x0002_MR-J5D1-G_14_en.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_14_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5558,7 +5259,6 @@
     {
       "id": "0x0002_MR-J5D1-G_14_ja.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_14_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5575,7 +5275,6 @@
     {
       "id": "0x0002_MR-J5D1-G_14_zh-Hans.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_14_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5592,7 +5291,6 @@
     {
       "id": "0x0002_MR-J5D1-G_15_en.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_15_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5609,7 +5307,6 @@
     {
       "id": "0x0002_MR-J5D1-G_15_ja.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_15_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5626,7 +5323,6 @@
     {
       "id": "0x0002_MR-J5D1-G_15_zh-Hans.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_15_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5643,7 +5339,6 @@
     {
       "id": "0x0002_MR-J5D1-G_16_en.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_16_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5660,7 +5355,6 @@
     {
       "id": "0x0002_MR-J5D1-G_16_ja.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_16_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5677,7 +5371,6 @@
     {
       "id": "0x0002_MR-J5D1-G_16_zh-Hans.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_16_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5694,7 +5387,6 @@
     {
       "id": "0x0002_MR-J5D1-G_17_en.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_17_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5711,7 +5403,6 @@
     {
       "id": "0x0002_MR-J5D1-G_17_ja.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_17_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5728,7 +5419,6 @@
     {
       "id": "0x0002_MR-J5D1-G_17_zh-Hans.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_17_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5745,7 +5435,6 @@
     {
       "id": "0x0002_MR-J5D1-G_18_en.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_18_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5762,7 +5451,6 @@
     {
       "id": "0x0002_MR-J5D1-G_18_ja.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_18_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5779,7 +5467,6 @@
     {
       "id": "0x0002_MR-J5D1-G_18_zh-Hans.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_18_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5796,7 +5483,6 @@
     {
       "id": "0x0002_MR-J5D1-G_19_en.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_19_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5813,7 +5499,6 @@
     {
       "id": "0x0002_MR-J5D1-G_19_ja.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_19_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5830,7 +5515,6 @@
     {
       "id": "0x0002_MR-J5D1-G_19_zh-Hans.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_19_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5847,7 +5531,6 @@
     {
       "id": "0x0002_MR-J5D1-G_21_en.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_21_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5864,7 +5547,6 @@
     {
       "id": "0x0002_MR-J5D1-G_21_ja.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_21_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5881,7 +5563,6 @@
     {
       "id": "0x0002_MR-J5D1-G_21_zh-Hans.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_21_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5898,7 +5579,6 @@
     {
       "id": "0x0002_MR-J5D1-G_22_en.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_22_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5915,7 +5595,6 @@
     {
       "id": "0x0002_MR-J5D1-G_22_ja.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_22_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5932,7 +5611,6 @@
     {
       "id": "0x0002_MR-J5D1-G_22_zh-Hans.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_22_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -5949,7 +5627,6 @@
     {
       "id": "0x0002_MR-J5D1-G_9_en.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_9_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -5962,7 +5639,6 @@
     {
       "id": "0x0002_MR-J5D1-G_9_ja.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_9_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -5975,7 +5651,6 @@
     {
       "id": "0x0002_MR-J5D1-G_9_zh-Hans.CSPP",
       "modelName": "MR-J5D1-G",
-      "image": "csp/img/0x0002_MR-J5D1-G_9_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -5988,7 +5663,6 @@
     {
       "id": "0x0002_MR-J5D2-G_11_en.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_11_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -6015,7 +5689,6 @@
     {
       "id": "0x0002_MR-J5D2-G_11_zh-Hans.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_11_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -6028,7 +5701,6 @@
     {
       "id": "0x0002_MR-J5D2-G_12_en.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_12_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -6041,7 +5713,6 @@
     {
       "id": "0x0002_MR-J5D2-G_12_ja.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_12_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -6055,7 +5726,6 @@
     {
       "id": "0x0002_MR-J5D2-G_12_zh-Hans.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_12_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -6068,7 +5738,6 @@
     {
       "id": "0x0002_MR-J5D2-G_13_en.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_13_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -6081,7 +5750,6 @@
     {
       "id": "0x0002_MR-J5D2-G_13_ja.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_13_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -6095,7 +5763,6 @@
     {
       "id": "0x0002_MR-J5D2-G_13_zh-Hans.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_13_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -6108,7 +5775,6 @@
     {
       "id": "0x0002_MR-J5D2-G_14_en.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_14_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6125,7 +5791,6 @@
     {
       "id": "0x0002_MR-J5D2-G_14_ja.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_14_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6143,7 +5808,6 @@
     {
       "id": "0x0002_MR-J5D2-G_14_zh-Hans.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_14_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6160,7 +5824,6 @@
     {
       "id": "0x0002_MR-J5D2-G_15_en.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_15_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6177,7 +5840,6 @@
     {
       "id": "0x0002_MR-J5D2-G_15_ja.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_15_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6195,7 +5857,6 @@
     {
       "id": "0x0002_MR-J5D2-G_15_zh-Hans.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_15_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6212,7 +5873,6 @@
     {
       "id": "0x0002_MR-J5D2-G_16_en.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_16_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6229,7 +5889,6 @@
     {
       "id": "0x0002_MR-J5D2-G_16_ja.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_16_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6247,7 +5906,6 @@
     {
       "id": "0x0002_MR-J5D2-G_16_zh-Hans.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_16_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6264,7 +5922,6 @@
     {
       "id": "0x0002_MR-J5D2-G_17_en.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_17_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6281,7 +5938,6 @@
     {
       "id": "0x0002_MR-J5D2-G_17_ja.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_17_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6299,7 +5955,6 @@
     {
       "id": "0x0002_MR-J5D2-G_17_zh-Hans.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_17_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6316,7 +5971,6 @@
     {
       "id": "0x0002_MR-J5D2-G_18_en.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_18_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6333,7 +5987,6 @@
     {
       "id": "0x0002_MR-J5D2-G_18_ja.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_18_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6351,7 +6004,6 @@
     {
       "id": "0x0002_MR-J5D2-G_18_zh-Hans.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_18_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6368,7 +6020,6 @@
     {
       "id": "0x0002_MR-J5D2-G_19_en.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_19_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6385,7 +6036,6 @@
     {
       "id": "0x0002_MR-J5D2-G_19_ja.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_19_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6403,7 +6053,6 @@
     {
       "id": "0x0002_MR-J5D2-G_19_zh-Hans.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_19_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6420,7 +6069,6 @@
     {
       "id": "0x0002_MR-J5D2-G_21_en.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_21_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6437,7 +6085,6 @@
     {
       "id": "0x0002_MR-J5D2-G_21_ja.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_21_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6455,7 +6102,6 @@
     {
       "id": "0x0002_MR-J5D2-G_21_zh-Hans.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_21_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6472,7 +6118,6 @@
     {
       "id": "0x0002_MR-J5D2-G_22_en.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_22_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6489,7 +6134,6 @@
     {
       "id": "0x0002_MR-J5D2-G_22_ja.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_22_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6507,7 +6151,6 @@
     {
       "id": "0x0002_MR-J5D2-G_22_zh-Hans.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_22_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6524,7 +6167,6 @@
     {
       "id": "0x0002_MR-J5D2-G_9_en.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_9_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -6537,7 +6179,6 @@
     {
       "id": "0x0002_MR-J5D2-G_9_ja.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_9_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -6551,7 +6192,6 @@
     {
       "id": "0x0002_MR-J5D2-G_9_zh-Hans.CSPP",
       "modelName": "MR-J5D2-G",
-      "image": "csp/img/0x0002_MR-J5D2-G_9_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -6564,7 +6204,6 @@
     {
       "id": "0x0002_MR-J5D3-G_11_en.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_11_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -6591,7 +6230,6 @@
     {
       "id": "0x0002_MR-J5D3-G_11_zh-Hans.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_11_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -6604,7 +6242,6 @@
     {
       "id": "0x0002_MR-J5D3-G_12_en.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_12_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -6617,7 +6254,6 @@
     {
       "id": "0x0002_MR-J5D3-G_12_ja.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_12_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -6631,7 +6267,6 @@
     {
       "id": "0x0002_MR-J5D3-G_12_zh-Hans.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_12_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -6644,7 +6279,6 @@
     {
       "id": "0x0002_MR-J5D3-G_13_en.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_13_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -6657,7 +6291,6 @@
     {
       "id": "0x0002_MR-J5D3-G_13_ja.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_13_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -6671,7 +6304,6 @@
     {
       "id": "0x0002_MR-J5D3-G_13_zh-Hans.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_13_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -6684,7 +6316,6 @@
     {
       "id": "0x0002_MR-J5D3-G_14_en.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_14_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6701,7 +6332,6 @@
     {
       "id": "0x0002_MR-J5D3-G_14_ja.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_14_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6719,7 +6349,6 @@
     {
       "id": "0x0002_MR-J5D3-G_14_zh-Hans.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_14_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6736,7 +6365,6 @@
     {
       "id": "0x0002_MR-J5D3-G_15_en.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_15_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6753,7 +6381,6 @@
     {
       "id": "0x0002_MR-J5D3-G_15_ja.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_15_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6771,7 +6398,6 @@
     {
       "id": "0x0002_MR-J5D3-G_15_zh-Hans.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_15_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6788,7 +6414,6 @@
     {
       "id": "0x0002_MR-J5D3-G_16_en.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_16_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6805,7 +6430,6 @@
     {
       "id": "0x0002_MR-J5D3-G_16_ja.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_16_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6823,7 +6447,6 @@
     {
       "id": "0x0002_MR-J5D3-G_16_zh-Hans.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_16_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6840,7 +6463,6 @@
     {
       "id": "0x0002_MR-J5D3-G_17_en.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_17_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6857,7 +6479,6 @@
     {
       "id": "0x0002_MR-J5D3-G_17_ja.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_17_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6875,7 +6496,6 @@
     {
       "id": "0x0002_MR-J5D3-G_17_zh-Hans.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_17_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6892,7 +6512,6 @@
     {
       "id": "0x0002_MR-J5D3-G_18_en.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_18_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6909,7 +6528,6 @@
     {
       "id": "0x0002_MR-J5D3-G_18_ja.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_18_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6927,7 +6545,6 @@
     {
       "id": "0x0002_MR-J5D3-G_18_zh-Hans.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_18_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6944,7 +6561,6 @@
     {
       "id": "0x0002_MR-J5D3-G_19_en.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_19_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6961,7 +6577,6 @@
     {
       "id": "0x0002_MR-J5D3-G_19_ja.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_19_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6979,7 +6594,6 @@
     {
       "id": "0x0002_MR-J5D3-G_19_zh-Hans.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_19_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -6996,7 +6610,6 @@
     {
       "id": "0x0002_MR-J5D3-G_21_en.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_21_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7013,7 +6626,6 @@
     {
       "id": "0x0002_MR-J5D3-G_21_ja.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_21_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7031,7 +6643,6 @@
     {
       "id": "0x0002_MR-J5D3-G_21_zh-Hans.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_21_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7048,7 +6659,6 @@
     {
       "id": "0x0002_MR-J5D3-G_22_en.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_22_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7065,7 +6675,6 @@
     {
       "id": "0x0002_MR-J5D3-G_22_ja.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_22_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7083,7 +6692,6 @@
     {
       "id": "0x0002_MR-J5D3-G_22_zh-Hans.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_22_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7100,7 +6708,6 @@
     {
       "id": "0x0002_MR-J5D3-G_9_en.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_9_en.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "General-Purpose AC Servo",
@@ -7113,7 +6720,6 @@
     {
       "id": "0x0002_MR-J5D3-G_9_ja.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_9_ja.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "汎用ACサーボ",
@@ -7127,7 +6733,6 @@
     {
       "id": "0x0002_MR-J5D3-G_9_zh-Hans.CSPP",
       "modelName": "MR-J5D3-G",
-      "image": "csp/img/0x0002_MR-J5D3-G_9_zh-Hans.CSPP.png",
       "classDefault": "B",
       "commIfTypeId": "CCLinkIETSN",
       "deviceTypeDetailRaw": "通用AC伺服",
@@ -7140,7 +6745,6 @@
     {
       "id": "0x0002_MR-J5W2-G_17_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_17_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7157,7 +6761,6 @@
     {
       "id": "0x0002_MR-J5W2-G_17_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_17_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7175,7 +6778,6 @@
     {
       "id": "0x0002_MR-J5W2-G_17_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_17_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7192,7 +6794,6 @@
     {
       "id": "0x0002_MR-J5W2-G_18_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_18_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7209,7 +6810,6 @@
     {
       "id": "0x0002_MR-J5W2-G_18_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_18_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7227,7 +6827,6 @@
     {
       "id": "0x0002_MR-J5W2-G_18_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_18_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7244,7 +6843,6 @@
     {
       "id": "0x0002_MR-J5W2-G_19_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_19_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7261,7 +6859,6 @@
     {
       "id": "0x0002_MR-J5W2-G_19_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_19_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7279,7 +6876,6 @@
     {
       "id": "0x0002_MR-J5W2-G_19_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_19_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7296,7 +6892,6 @@
     {
       "id": "0x0002_MR-J5W2-G_21_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_21_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7313,7 +6908,6 @@
     {
       "id": "0x0002_MR-J5W2-G_21_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_21_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7331,7 +6925,6 @@
     {
       "id": "0x0002_MR-J5W2-G_21_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_21_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7348,7 +6941,6 @@
     {
       "id": "0x0002_MR-J5W2-G_22_en.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_22_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7365,7 +6957,6 @@
     {
       "id": "0x0002_MR-J5W2-G_22_ja.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_22_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7383,7 +6974,6 @@
     {
       "id": "0x0002_MR-J5W2-G_22_zh-Hans.CSPP",
       "modelName": "MR-J5W2-G",
-      "image": "csp/img/0x0002_MR-J5W2-G_22_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7400,7 +6990,6 @@
     {
       "id": "0x0002_MR-J5W3-G_17_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_17_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7417,7 +7006,6 @@
     {
       "id": "0x0002_MR-J5W3-G_17_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_17_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7435,7 +7023,6 @@
     {
       "id": "0x0002_MR-J5W3-G_17_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_17_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7452,7 +7039,6 @@
     {
       "id": "0x0002_MR-J5W3-G_18_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_18_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7469,7 +7055,6 @@
     {
       "id": "0x0002_MR-J5W3-G_18_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_18_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7487,7 +7072,6 @@
     {
       "id": "0x0002_MR-J5W3-G_18_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_18_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7504,7 +7088,6 @@
     {
       "id": "0x0002_MR-J5W3-G_19_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_19_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7521,7 +7104,6 @@
     {
       "id": "0x0002_MR-J5W3-G_19_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_19_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7539,7 +7121,6 @@
     {
       "id": "0x0002_MR-J5W3-G_19_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_19_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7556,7 +7137,6 @@
     {
       "id": "0x0002_MR-J5W3-G_21_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_21_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7573,7 +7153,6 @@
     {
       "id": "0x0002_MR-J5W3-G_21_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_21_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7591,7 +7170,6 @@
     {
       "id": "0x0002_MR-J5W3-G_21_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_21_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7608,7 +7186,6 @@
     {
       "id": "0x0002_MR-J5W3-G_22_en.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_22_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7625,7 +7202,6 @@
     {
       "id": "0x0002_MR-J5W3-G_22_ja.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_22_ja.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7643,7 +7219,6 @@
     {
       "id": "0x0002_MR-J5W3-G_22_zh-Hans.CSPP",
       "modelName": "MR-J5W3-G",
-      "image": "csp/img/0x0002_MR-J5W3-G_22_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7660,7 +7235,6 @@
     {
       "id": "0x0000_NZ2GN-GFB_1_en.CSPP",
       "modelName": "NZ2GN-GFB",
-      "image": "csp/img/0x0000_NZ2GN-GFB_1_en.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7694,7 +7268,6 @@
     {
       "id": "0x0000_NZ2GN-GFB_1_zh-Hans.CSPP",
       "modelName": "NZ2GN-GFB",
-      "image": "csp/img/0x0000_NZ2GN-GFB_1_zh-Hans.CSPP.png",
       "classDefault": "B",
       "classOptions": [
         "A",
@@ -7707,6 +7280,191 @@
       "r_w_defaultSize": 40,
       "s_b_defaultSize": 16,
       "s_w_defaultSize": 40
+    },
+    {
+      "id": "0x0000_MXR300-16_1_en",
+      "modelName": "MXR300-16",
+      "classDefault": "B",
+      "commIfTypeId": "CCLinkIETSN",
+      "deviceTypeDetailRaw": "MX Controller",
+      "deviceTypeDetailNormalized": "マスタ局専用ユニット",
+      "r_b_defaultSize": 32,
+      "r_w_defaultSize": 16,
+      "s_b_defaultSize": 32,
+      "s_w_defaultSize": 16
+    },
+    {
+      "id": "0x0000_MXR300-16_1_ja",
+      "modelName": "MXR300-16",
+      "image": "csp/img/0x0000_MXR300-16_1_ja.png",
+      "classDefault": "B",
+      "commIfTypeId": "CCLinkIETSN",
+      "deviceTypeDetailRaw": "MXコントローラ",
+      "deviceTypeDetailNormalized": "マスタ局専用ユニット",
+      "r_b_defaultSize": 32,
+      "r_w_defaultSize": 16,
+      "s_b_defaultSize": 32,
+      "s_w_defaultSize": 16
+    },
+    {
+      "id": "0x0000_MXR300-16_1_zh-Hans",
+      "modelName": "MXR300-16",
+      "classDefault": "B",
+      "commIfTypeId": "CCLinkIETSN",
+      "deviceTypeDetailRaw": "MX控制器",
+      "deviceTypeDetailNormalized": "マスタ局専用ユニット",
+      "r_b_defaultSize": 32,
+      "r_w_defaultSize": 16,
+      "s_b_defaultSize": 32,
+      "s_w_defaultSize": 16
+    },
+    {
+      "id": "0x0000_MXR300-32_1_en",
+      "modelName": "MXR300-32",
+      "classDefault": "B",
+      "commIfTypeId": "CCLinkIETSN",
+      "deviceTypeDetailRaw": "MX Controller",
+      "deviceTypeDetailNormalized": "マスタ局専用ユニット",
+      "r_b_defaultSize": 32,
+      "r_w_defaultSize": 16,
+      "s_b_defaultSize": 32,
+      "s_w_defaultSize": 16
+    },
+    {
+      "id": "0x0000_MXR300-32_1_ja",
+      "modelName": "MXR300-32",
+      "image": "csp/img/0x0000_MXR300-32_1_ja.png",
+      "classDefault": "B",
+      "commIfTypeId": "CCLinkIETSN",
+      "deviceTypeDetailRaw": "MXコントローラ",
+      "deviceTypeDetailNormalized": "マスタ局専用ユニット",
+      "r_b_defaultSize": 32,
+      "r_w_defaultSize": 16,
+      "s_b_defaultSize": 32,
+      "s_w_defaultSize": 16
+    },
+    {
+      "id": "0x0000_MXR300-32_1_zh-Hans",
+      "modelName": "MXR300-32",
+      "classDefault": "B",
+      "commIfTypeId": "CCLinkIETSN",
+      "deviceTypeDetailRaw": "MX控制器",
+      "deviceTypeDetailNormalized": "マスタ局専用ユニット",
+      "r_b_defaultSize": 32,
+      "r_w_defaultSize": 16,
+      "s_b_defaultSize": 32,
+      "s_w_defaultSize": 16
+    },
+    {
+      "id": "0x0000_MXR300-64_1_en",
+      "modelName": "MXR300-64",
+      "classDefault": "B",
+      "commIfTypeId": "CCLinkIETSN",
+      "deviceTypeDetailRaw": "MX Controller",
+      "deviceTypeDetailNormalized": "マスタ局専用ユニット",
+      "r_b_defaultSize": 32,
+      "r_w_defaultSize": 16,
+      "s_b_defaultSize": 32,
+      "s_w_defaultSize": 16
+    },
+    {
+      "id": "0x0000_MXR300-64_1_ja",
+      "modelName": "MXR300-64",
+      "image": "csp/img/0x0000_MXR300-64_1_ja.png",
+      "classDefault": "B",
+      "commIfTypeId": "CCLinkIETSN",
+      "deviceTypeDetailRaw": "MXコントローラ",
+      "deviceTypeDetailNormalized": "マスタ局専用ユニット",
+      "r_b_defaultSize": 32,
+      "r_w_defaultSize": 16,
+      "s_b_defaultSize": 32,
+      "s_w_defaultSize": 16
+    },
+    {
+      "id": "0x0000_MXR300-64_1_zh-Hans",
+      "modelName": "MXR300-64",
+      "classDefault": "B",
+      "commIfTypeId": "CCLinkIETSN",
+      "deviceTypeDetailRaw": "MX控制器",
+      "deviceTypeDetailNormalized": "マスタ局専用ユニット",
+      "r_b_defaultSize": 32,
+      "r_w_defaultSize": 16,
+      "s_b_defaultSize": 32,
+      "s_w_defaultSize": 16
+    },
+    {
+      "id": "0x0000_MXR500-128_1_en",
+      "modelName": "MXR500-128",
+      "classDefault": "B",
+      "commIfTypeId": "CCLinkIETSN",
+      "deviceTypeDetailRaw": "MX Controller",
+      "deviceTypeDetailNormalized": "マスタ局専用ユニット",
+      "r_b_defaultSize": 32,
+      "r_w_defaultSize": 16,
+      "s_b_defaultSize": 32,
+      "s_w_defaultSize": 16
+    },
+    {
+      "id": "0x0000_MXR500-128_1_ja",
+      "modelName": "MXR500-128",
+      "image": "csp/img/0x0000_MXR500-128_1_ja.png",
+      "classDefault": "B",
+      "commIfTypeId": "CCLinkIETSN",
+      "deviceTypeDetailRaw": "MXコントローラ",
+      "deviceTypeDetailNormalized": "マスタ局専用ユニット",
+      "r_b_defaultSize": 32,
+      "r_w_defaultSize": 16,
+      "s_b_defaultSize": 32,
+      "s_w_defaultSize": 16
+    },
+    {
+      "id": "0x0000_MXR500-128_1_zh-Hans",
+      "modelName": "MXR500-128",
+      "classDefault": "B",
+      "commIfTypeId": "CCLinkIETSN",
+      "deviceTypeDetailRaw": "MX控制器",
+      "deviceTypeDetailNormalized": "マスタ局専用ユニット",
+      "r_b_defaultSize": 32,
+      "r_w_defaultSize": 16,
+      "s_b_defaultSize": 32,
+      "s_w_defaultSize": 16
+    },
+    {
+      "id": "0x0000_MXR500-256_1_en",
+      "modelName": "MXR500-256",
+      "classDefault": "B",
+      "commIfTypeId": "CCLinkIETSN",
+      "deviceTypeDetailRaw": "MX Controller",
+      "deviceTypeDetailNormalized": "マスタ局専用ユニット",
+      "r_b_defaultSize": 32,
+      "r_w_defaultSize": 16,
+      "s_b_defaultSize": 32,
+      "s_w_defaultSize": 16
+    },
+    {
+      "id": "0x0000_MXR500-256_1_ja",
+      "modelName": "MXR500-256",
+      "image": "csp/img/0x0000_MXR500-256_1_ja.png",
+      "classDefault": "B",
+      "commIfTypeId": "CCLinkIETSN",
+      "deviceTypeDetailRaw": "MXコントローラ",
+      "deviceTypeDetailNormalized": "マスタ局専用ユニット",
+      "r_b_defaultSize": 32,
+      "r_w_defaultSize": 16,
+      "s_b_defaultSize": 32,
+      "s_w_defaultSize": 16
+    },
+    {
+      "id": "0x0000_MXR500-256_1_zh-Hans",
+      "modelName": "MXR500-256",
+      "classDefault": "B",
+      "commIfTypeId": "CCLinkIETSN",
+      "deviceTypeDetailRaw": "MX控制器",
+      "deviceTypeDetailNormalized": "マスタ局専用ユニット",
+      "r_b_defaultSize": 32,
+      "r_w_defaultSize": 16,
+      "s_b_defaultSize": 32,
+      "s_w_defaultSize": 16
     }
   ]
 }
